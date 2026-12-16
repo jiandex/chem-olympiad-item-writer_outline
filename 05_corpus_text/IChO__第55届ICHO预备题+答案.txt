@@ -1,0 +1,6947 @@
+
+===== [P1/114] =====
+ 
+ 
+ 
+ 
+ 
+ 
+Solutions Preparatory Problems
+ 
+ 
+Finding Solutions 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2023-06-02, Version 3
+
+===== [P2/114] =====
+Solution: The Sun-to-Fuel Project 
+ 
+1.1. 
+𝑀𝐶𝑒𝑂2 = 172.12 𝑔/𝑚𝑜𝑙 
+ 
+Thus: 
+𝑂2 𝑟𝑒𝑙𝑒𝑎𝑠𝑒= 0.0117 𝑚𝑜𝑙 𝑚𝑜𝑙𝐶𝑒𝑂2
+−1 
+𝐻2 𝑝𝑟𝑜𝑑𝑢𝑐𝑡𝑖𝑜𝑛= 0.0158 𝑚𝑜𝑙 𝑚𝑜𝑙𝐶𝑒𝑂2
+−1 
+𝐶𝑂 𝑝𝑟𝑜𝑑𝑢𝑐𝑡𝑖𝑜𝑛= 0.0067 𝑚𝑜𝑙 𝑚𝑜𝑙𝐶𝑒𝑂2
+−1 
+ 
+The amount of syngas produced equals the amount of “O” released within the 
+margin of error and δ is calculated to be: 
+𝛿= 2 ∗(𝑂2 𝑟𝑒𝑙𝑒𝑎𝑠𝑒) = 0.0234 
+ 
+1.2. 
+Based on the oxygen balance, α can be determined: 
+ 
+2 −𝛿𝑜𝑥= 2 −𝛿𝑟𝑒𝑑+ 2 ∗𝛼 
+𝛼= 𝛿𝑟𝑒𝑑−𝛿𝑜𝑥
+2
+ 
+ 
+Thus: 
+i) 
+2
+𝛿𝑟𝑒𝑑−𝛿𝑜𝑥 CeO2−𝛿𝑜𝑥→
+2
+𝛿𝑟𝑒𝑑−𝛿𝑜𝑥 CeO2−𝛿𝑟𝑒𝑑+ O2 
+ii) 
+1
+𝛿𝑟𝑒𝑑−𝛿𝑜𝑥 CeO2−𝛿𝑟𝑒𝑑+ CO2 →
+1
+𝛿𝑟𝑒𝑑−𝛿𝑜𝑥 CeO2−𝛿𝑜𝑥+ CO 
+iii) 
+1
+𝛿𝑟𝑒𝑑−𝛿𝑜𝑥 CeO2−𝛿𝑟𝑒𝑑+ 𝐻2O →
+1
+𝛿𝑟𝑒𝑑−𝛿𝑜𝑥 CeO2−𝛿𝑜𝑥+ 𝐻2 
+ 
+To help understand this equation, assume 𝛿𝑜𝑥= 0.05 and 𝛿𝑟𝑒𝑑= 0.10. Then: 
+ 
+Reduction: 
+40 CeO1.95 →40 CeO1.90 + O2 
+ 
+Oxidation: 
+20 CeO1.90 + CO2 →20 CeO1.95 + CO 
+ 
+1.3. 
+ 
+α increases with increasing temperature and with decreasing O2 partial pressure 
+during the reduction process. High temperature and low O2 partial pressure are the 
+most suitable conditions. 
+ 
+1.4. 
+ 
+ 2 𝛼1773 = 𝑒𝑥𝑝(−0.2231 𝑙𝑜𝑔 (
+0.1∗10−3 𝑏𝑎𝑟
+1 𝑏𝑎𝑟
+) −2.3040) = 0.0388  
+𝛼1773 𝐾= 𝛿𝑟𝑒𝑑−𝛿𝑜𝑥
+2
+≅𝛿𝑟𝑒𝑑,1773 𝐾
+2
+= 0.0194 
+ 
+For the system in question 1, 𝛼=
+𝛿
+2 = 0.0117 < 𝛼1773 𝐾. This means that for the 
+release of one O-atom, the system in question 1 requires 
+1
+0.0117 = 42.7 CeO2 units 
+while the system here requires 
+1
+0.0388 = 25.8 CeO2 units only. 
+
+===== [P3/114] =====
+ 
+5. 
+ 
+2 𝛼1673 = 𝑒𝑥𝑝(−0.2105 𝑙𝑜𝑔 (
+0.1∗10−3 𝑏𝑎𝑟
+1 𝑏𝑎𝑟
+) −2.613) = 0.0169  
+𝛼1673 𝐾= 𝛿𝑟𝑒𝑑−𝛿𝑜𝑥
+2
+≅𝛿𝑟𝑒𝑑,1773 𝐾
+2
+= 0.0085 
+𝛼1673 𝐾−𝛼1773 𝐾
+𝛼1773 𝐾
+= 0.0085 −0.0194
+0.0194
+= −0.562 
+The oxygen exchange capacity drops by 56.2%. 
+ 
+6. 
+ 
+𝑛𝐻2
+𝑛𝐶𝑂𝑥
+ = 
+𝑛𝐻2
+𝑛𝐶𝑂+ 𝑛𝐶𝑂2
+ = 
+40.7
+4.3 + 22.4 = 1.52 
+ 
+7. 
+ 
+𝑐𝑜𝑛𝑣=
+𝑛𝐶𝑂
+𝑛𝐶𝑂+ 𝑛𝐶𝑂2
+ = 
+4.3
+4.3 + 22.4 = 0.16 
+8. 
+ 
+𝑛𝐻2
+𝑛𝐶𝑂𝑥
+ = 
+𝑛𝐻2
+𝑛𝐶𝑂+ 𝑛𝐶𝑂2
+ = 
+59.9
+6.0 + 17.2 = 2.58 
+𝑐𝑜𝑛𝑣=
+𝑛𝐶𝑂
+𝑛𝐶𝑂+ 𝑛𝐶𝑂2
+ = 
+6.0
+6.0 + 17.2 = 0.26 
+ 
+ 
+9. 
+ 
+Alkanes: 
+𝑛 𝐶𝑂+ (2𝑛+ 1) 𝐻2 →𝐶𝑛𝐻2𝑛+2 + 𝑛 𝐻2𝑂 
+Alkenes: 
+𝑛 𝐶𝑂+ 2𝑛 𝐻2 →𝐶𝑛𝐻2𝑛+ 𝑛 𝐻2𝑂 
+ 
+10. 
+ 
+H2 + CO: 
+𝐶𝑂+ 2 𝐻2 →𝐶𝐻4𝑂 
+H2 + CO2: 
+𝐶𝑂2 + 3 𝐻2 →𝐶𝐻4𝑂+ 𝐻2𝑂 
+ 
+11. 
+Liquid alkane/alkene production requires a H2 to CO ratio of about 2, whereas the 
+methanol production requires a H2 to COx ratio of 2.5 – 2.8. Thus the 20 minute run is 
+not ideal for either process, the short run is well suitable for the production of 
+methanol. 
+ 
+12. 
+𝑛𝐻2 = 59.5% ∗96.2 𝐿
+22.4 𝐿= 2.55 𝑚𝑜𝑙 
+𝑛𝐶𝑂= 4.6% ∗96.2 𝐿
+22.4 𝐿= 0.20 𝑚𝑜𝑙 
+𝑛𝐶𝑂2 = 𝑛𝐻2 −2.69 ∗𝑛𝐶𝑂
+2.69
+= 0.75 𝑚𝑜𝑙 
+ 
+Judging from the stoichiometries in 10, full conversion requires 2 ∗0.20 𝑚𝑜𝑙+ 3 ∗
+0.75 𝑚𝑜𝑙= 2.65 𝑚𝑜𝑙 H2. As such H2 is the limiting component and the theoretical 
+maximum amount of methanol produced is: 
+
+===== [P4/114] =====
+ 
+2.55 𝑚𝑜𝑙
+2.65 𝑚𝑜𝑙∗(0.20 𝑚𝑜𝑙+ 0.75 𝑚𝑜𝑙) = 0.91 𝑚𝑜𝑙 
+ 
+The mass of produced MeOH is then: 
+ 
+𝑚𝑀𝑒𝑂𝐻= 0.85 ∗0.91 𝑚𝑜𝑙∗32.04 𝑔
+𝑚𝑜𝑙= 24.8 𝑔 
+
+===== [P5/114] =====
+Solution: Many-faceted Oxides of Carbon 
+ 
+ 
+2.1. 
+a) 
+ 
+ 
+2.2. 
+ O activators: Xδ+, Zδ+; C activators: Yδ-  or X = Lewis acid and Y = Lewis base 
+ 
+2.3. 
+CaCO3  
+ 
+→ 
+CaO + CO2 
+ 
+CaO + 3C 
+ 
+→ 
+CaC2+ CO 
+ 
+CaC2 + N2 
+ 
+→ 
+CaCN2 + C 
+ 
+2 CaCN2 + 2 H2O 
+→ 
+Ca(OH)2 + Ca(HCN2)2 
+ 
+ 
+Ca(HCN2)2 + H2CO3 
+→ 
+CaCO3 + 2 H2CN2 
+ 
+H2CN2 + H2O 
+ 
+→ 
+CO(NH2)2 
+ 
+2.4. 
+H2CN2 : 
+ 
+ 
+ 
+2.5.  
+i) -  Ammonium Carbamate: 
+ 
+ 
+ii-  Carbamate or dicarbamate: 
+ 
+ 
+ 
+iii- cyclic ester: 
+ 
+ 
+ 
+ 
+iv-  Lactone from 2 butadien + CO2 or 1 Butadien + CO2: 
+ 
+ 
+ 
+ 
+or     
+ 
+ 
+ 
+ 
+ 
+
+===== [P6/114] =====
+2.6. 
+ 
+ 
+ 
+ 
+2.7. 
+1. CO3,  carbontrioxide 
+ 
+ 
+ 
+ 
+2. C3O2, carbonsuboxide 
+ 
+ 
+3. 
+C12O9, mellitic anhydride 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== [P7/114] =====
+ 
+ 
+2.8. 
+ tetrahedral 
+Ni(CO)4 
+ 
+ 
+ 
+2.9. 
+Fe(CO)5 
+ trigonal bipyramidal 
+ 
+ 
+ 
+ 
+2.10. 
+ 
+squaric acid 
+ 
+ 
+ 
+2.11 
+The dianion is resonance stabilized and the mono anion is stabilized by intramolecular 
+hydrogen bonding. 
+ 
+2.12. 
+ 
+Croconic acid 
+ 
+
+===== [P8/114] =====
+Solutions (Theory)
+S3-1
+English (Official)
+Solutions - What to do with CO2
+3.1
+The constant value k adds up to 2.69 ⋅105 ⋅1 ⋅5 ⋅10−6 ⋅2.35 ⋅10−3 = 3.15 ⋅10−3 unit of 𝑘is C
+(V–1/2 cm–2 s–1/2)
+3.2
+y-axis: peak current in mA
+x-axis: potential sweep rate in (V/s)1/2
+ 
+The plotted graph shows a slope of 14.94 ± 0.5 mA/(V/s)
+1/2
+=
+14.94 ⋅
+10−3 A/(V/s)
+1/2.
+Since 𝑘⋅𝐴
+=
+slope we have 𝐴
+=
+slope/𝑘and thus
+𝐴= 14.94/3.15 = 4.74 ± 0.2 cm2.
+3.3
+CO2 + H2O + 2e−→CO + 2OH−
+2H2O + 2e−→H2 + 2OH−
+3.4
+𝑛=
+𝑄
+𝑧⋅𝐹= 𝐼𝑡
+𝑧𝐹
+⟹
+𝐼= 𝑛𝑧𝐹
+𝑡
+⟹
+𝐼𝐶𝑂= −(0.005mol ⋅2 ⋅96485A s / (36000 s) =
+−0.0268A
+⟹
+𝐼𝑡𝑜𝑡= −0.0268A/0.76 = −0.0352A
+⟹
+𝑗𝑡𝑜𝑡= −0.0352
+A
+10 cm2
+=
+−0.00352A cm−2
+𝑛=
+𝑄
+𝑧⋅𝐹= 𝐼𝑡
+𝑧𝐹
+⟹
+𝐼= 𝑛𝑧𝐹
+𝑡
+⟹
+𝐼𝐶𝑂= −(0.005mol ⋅2 ⋅96485A s / (36000 s) =
+−0.0268A
+⟹
+𝐼𝑡𝑜𝑡= −0.0268A/0.76 = −0.0352A
+⟹
+𝑗𝑡𝑜𝑡= −0.0352
+A
+10 cm2
+=
+−0.00352A cm−2
+3.5
+𝑗𝐻2 = 𝑗𝑡𝑜𝑡⋅𝐹𝐸𝐻2 = −0.00352A cm−2 ⋅0.24 = −0.00084A cm−2 (of note, by convention ca-
+thodic currents have a negative sign.
+
+===== [P9/114] =====
+Solutions (Theory)
+S3-2
+English (Official)
+3.6
+𝑗𝑡𝑜𝑡= −33.9 mA cm−2
+𝐹𝐸𝑝𝑟𝑜𝑑𝑢𝑐𝑡= 𝑗𝑝𝑟𝑜𝑑𝑢𝑐𝑡/𝑗𝑡𝑜𝑡→𝐹𝐸𝐶𝑂= 14.1%
+𝐹𝐸𝐻2 = 25.1%
+𝐹𝐸𝐶𝐻4 = 55.5%
+𝐹𝐸𝐶2𝐻6 = 5.3%
+
+===== [P10/114] =====
+Solution - Pathways to H2 and catalysts 
+ 
+Hydrides 
+ 
+4.1. 
+It is both, an acid base reaction, a proton is transferred from water to the hydride 
+ion,  and a redox reaction since it is a comproportionation: –I   +   +I     →    0 
+ 
+4.2. 
+The overall G° of this reaction is  -432+360=-72kJ/mol. Thus, the disproportionation 
+may not be higher than +72kJ/mol. According to G°=-nˑFˑE°, this corresponds to a 
+disproportionation potential of -0.75V.  
+ 
+4.3. 
+The most common oxidation states of Co are +I (d8), +II (d7) and +III (d6). Thus, Co-H is 
+in the oxidation state +I as a hydride and +III as an acid. Formal comproportionation 
+to +II. 
+ 
+4.4. 
+If pKa1 goes up, pKa2 goes up:  The ligand donates electrons to the metal center, making 
+it electron rich. The more electron density is localized on the metal center, the more 
+the pKa1 increases and the H becomes less acidic and more “hydridic”. 
+ 
+ 
+ 
+4.5.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Since 2 disproportionates, its level must be above the line between 1 and 3. If the 
+standard potential is about 0V, the potential at pH=7 is about -0.41V. 
+ 
+ 
+4.6. 
+With the given data, the TS°r can be calculated: TS°r = 298*(205+2ˑ41.6 -
+2ˑ43.6)/2=29.9kJ/mol. With the Gibbs formula, G°r is thus -318kJ/mol.  
+ 
+For K=1, G°r is 0 or H°r=TS°r. or 348=Tˑ29.9 and T=3462K assuming that H°r is 
+temperature independent. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== [P11/114] =====
+Catalysts 
+ 
+4.7. 
+ 
+ 
+ 
+4.8.  
+The E°1/2 for the reaction [CuL2]2+  + 1e-→ [CuL2]+ becomes more positive the bulkier 
+the red groups are. 
+ 
+4.9.  
+ 
+  
+ 
+F is the only possibility. After excitation, the electron is in a higher level than the LUMO of 
+the WRC and can be transferred. The "hole" of the sensitizer can be filled with an electron 
+from the HOMO of the WOC. These three processes lead to charge separation. 
+ 
+ 
+ 
+ 
+
+===== [P12/114] =====
+4.10. 
+ 
+ 
+Water transfers an electron from its highest occupied energy level to WOC and is 
+thereby oxidized and WRC gives an electron from its lowest unoccupied energy level  
+into the lowest unoccupied energy level  of water. 
+ 
+4.11. E° corresponds to 1.23eV per electron and thus to 1.97ˑ10-19J. With E=hˑ=hˑc/, we 
+get for = 1003.8nm 
+ 
+4.12. Etot = Eps + Eex     thus hˑc/inc = hˑc/ex + hˑc/(1003) or ex= (incˑps)( ps-inc) 
+ 
+For the 500nm photon, the excess energy would thus correspond to a photon of 994nm 
+ 
+ 
+
+===== [P13/114] =====
+1 
+ 
+Solution – Two Transition Metals – Many Oxidation States 
+ 
+ 
+5.1. 
+ 
+ 
+a) 1.4 V      b) 2.0 V 
+ 
+ 
+ 
+The following information about the different species is given:  
+ 
+Species 
+Oxidation State 
+of Ru 
+Charge 
+of 
+complex 
+Molecular Mass (g/mol) 
+A 
++VI 
+-2 
+540.69 
+B 
++III 
+none 
+261.42 
+C 
++III 
+-2 
+> 260 
+D 
++IV 
+-2 
+ 
+E 
++III 
+-3  
+ 
+ 
+ 
+5.2 A  Cs2[RuO2Cl4 ]; calculation example: 
+oxidation state and anion charge require 8 neg. charges; counterion can only be Cs 
+possible composition of the anion (without charges) 
+RuCl8 
+RuOCl6 
+RuO2Cl4 
+RuO3Cl2(H2O) 
+Only RuO2Cl4 is 6 coordinate and fits together with 2 Cs the MM of   540.69 
+ 
+B: RuCl3 * 3 H2O       C:  [RuCl5H2O] 2–     D: [RuCl6 ] 2–     E: [RuCl6 ] 3– 
+5.3 F contains a Ru-O-Ru unit: 
+ 
+ 
+ 
+ 
+ 
+ 
+5.4 RuO4  +   2 CsCl  +  4 HCl     →   Cs2[RuO2Cl4 ]  + 2 H2O  + Cl2 
+ 
+ 
+
+===== [P14/114] =====
+2 
+ 
+5.5 Draw the missing structures A, B, and C. 
+A   Ester:  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+B   oxidized ester  
+  
+ 
+ 
+ 
+C  dihydroxy compound 
+ 
+ 
+ 
+ 
+ 
+ 
+5.6. 
+ Ox states: RuO4:  VIII, A : +VI,  B:  +VIII,   
+ 
+5.7.  tetrahydrofuran derivative  
+ 
+(a tetrahydropyran derivative is 
+ 
+ 
+ 
+ 
+      also possible) 
+ 
+ 
+ 
+5.8.  tetrahydropyran derivative 
+  
+ 
+ 
+ 
+5.9. 
+Table 1 
+Redox reactions at pH 0 
+E0 / V 
+Mn2+ + 2e–  → Mn 
+ 
+ 
+-1.18 
+Mn3+ + e-  → Mn2+ 
+1.51 
+MnO2 + 4H3O+ + e-  →Mn3+  +. 6 H2O 
+0.95 
+H3MnO4 + H3O+ + e-  → MnO2 + 3 H2O 
+2.90 
+H2MnO4 + H3O+ + e-  →H3MnO4. +. H2O 
+1.28  
+MnO4- + 2H3O+ + e-  → H2MnO4 +.3 H2O 
+0.92  
+
+===== [P15/114] =====
+3 
+ 
+ 
+ 
+Table 2 
+ 
+Redox reactions at pH 14 
+ 
+E0 / V 
+Mn(OH)2 + 2e–  → Mn + 2 OH– 
+-1.56 
+Mn2O3 + 3H2O + 2e-   → 2Mn(OH)2 + 2OH- -0.25 
+2MnO2 + H2O + 2e-  → Mn2O3 + 2OH- 
+0.15 
+MnO43- + 2H2O + e-  → MnO2 + 4OH-   
+0.97 
+MnO42- + e-  →. MnO43- 
+0.27 
+MnO4–   +. e–   → MnO42-  
+0.56 
+ 
+ 
+5.10.     pH 14 
+ 
+5.11.   
+a)  and  b) 
+ 
+In  both cases disproportionation ; they are above the line that connects their neighbours. 
+a)  2 H3MnO4      → 
+MnO2. +. H2MnO4.   +  2 H2O 
+b) 2 Mn3+   + 2 H2O.  →.    Mn 2+. +. MnO2  +. 4 H+ 
+ 
+5.12.  2 molecules of acetone.  
+ 
+ 
+ 
+ 
+
+===== [P16/114] =====
+4 
+ 
+5.13.  
+red.: MnO4- + 3 e- + 4H+ → MnO2 + 2 H2O                                (x 4) 
+ox.: C6H12 + 2 H2O → 2 (C3H6O) + 4 e- + 4 H+                             (x 3) 
+ 4 MnO4- + 4 H+ + 3 (C6H12) → 4 MnO2 + 2 H2O + 6 (C3H6O) 
+ 
+ 
+ 
+
+===== [P17/114] =====
+Solutions - Useful Radioactivity 
+ 
+6.1. 
+a) 
+lnA – ln A0 = –
+ t 
+A = 29 MBq 
+b) 
+ 
+1.02 MBq 
+c) 
+13:05:20 
+d) 
+ 
+T1/2 = ln2/        
+ = 0.0001706 s-1 
+A = 
+ 
+1g = x N 
+ 
+1g 68Ga = 8.855*1021 Teile 
+A= 0.0001706 s-1 x 8.855*1021 = 1.51*1018 Bq / gr = 1.51*109 GBq / gr 
+ 
+6.2 
+ 
+(1) -,   (2) +,  (3)  
+6.3. 
+What are the isotopes A and B? 
+A = U-239         B = Np-239 
+ 
+6.4. 
+Th-232 (n) → Th-233 ( -) → Pa-233 ( -)  →  U-233 
+ 
+6.5. 
+ 
+ 
+N = No e– t 
+ 
+ 
+ 
+ 
+ 
+(1) 
+No can be replaced when the number of daughter nuclides (D) is taken into account: 
+  
+No = N + D 
+ 
+Equation (1) can then be written as  
+N = (N + D)   e– t 
+N   e t = N + D 
+D = N    (e t – 1) or, D being ND and N = NM , you get the above equation 
+
+===== [P18/114] =====
+ND = NM(e t – 1) 
+6.6. 
+ 
+ 
+ 
+ 
+1) 
+89.14% undergo a β–decay to the ground state of 40Ca.       
+2)    0.2% undergo an electron capture to the ground state of   
+40Ar 
+ 
+1) 
+10.66%  undergo an electron capture to the excited 
+state of 40Ar 
+Decay of the excited state of 40 Ar to the ground state  
+under γ-𝑒𝑚𝑖𝑠𝑠𝑖𝑜𝑛 
+ 
+ 
+ 
+ 
+ 
+ 
+Proton number 
+ 
+ 
+ 
+6.7. 
+ 
+λtot=λβ+λε= 5.54310-10 α-1     NK-40 = 0.012% of 0.14 kg * 40/39 = 0.0172 mg 
+ 
+ND = NM(et-1) 
+NAr-40 + NCa-40 = NK-40(et-1) 
+NAr-40 + NCa-40 = ( + )tot .NK-40.(et-1) 
+NAr-40 + NCa-40 = tot  NK-40(et-1) +tot.NK-40(et-1) 
+ NAr-40 =tot.NK-40(et-1) 
+ 
+ 
+t = 1/tot  ln(NAr-40/NK-40 tot/ε+1) 
+ 
+ 
+t = 755.103 a 
+ 
+ 
+ 
+ 
+
+===== [P19/114] =====
+Solution – Heavy Metal Detoxification 
+ 
+7.1. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+7.2. 
+ 
+ 
+ 
+7.3.     The meso form 
+ 
+7.4. 
+First Proton: 
+R-COOH   →    H+ + R-COO– 
+0.1 – x  
+x     
+x 
+The resulting quadratic equation renders c(H+) = c(RCOO–)  = x = 0.013 mol/L.  
+pH = 1.886 
+ 
+Second proton 
+ 
+initial 
+R’-COOH 
+H+                    + 
+R’-COO– 
+change 
+– 
+ y 
++ y 
++ y 
+equilibrium 
+0.013 – y 
+0.013 + y 
+y 
+ 
+The resulting quadratic equation renders y =  0.000262 
+Thus c(H+)  = 0.013 + y  =  0.013 + 0.000262  =  0.01326 
+pH = 1.877 
+ 
+The S-H protons can be neglected. Also, the approximation of decoupling the two dissociation 
+steps is justified, since the difference is small and otherwise the algebra would be much more 
+complicated. 
+O
+OH
+O
+HO
+SH
+O
+HO
+O
+OH
+O
+S
+H
+S H
+O
+O
+HO
+O
+OH
+O
+SH
+SH
+1) Li, THF
+2) MeOH
+
+===== [P20/114] =====
+7.5.  
+Pb (and Cd): bonding through O and S; Hg bonding through the two S since the Hg IR 
+spectrum shows no  -COO– band. 
+ 
+ 
+7.6. 
+The Hg complex has two free carbonic acid group; when losing a proton the resulting 
+carboxylate anion is stabilized by an additional hydrogen bond from the other 
+carboxylic group. This reaction is similar to malonic acid. 
+        
+The Pb complex has only one carboxylic group, the pka is in the range of acetic acid. 
+ 
+ 
+7.7. 
+ 
+DMSA [mol/L] 
+Pb [mol/L] 
+Pb(DMSA) 
+Initial 
+4.12 E-4 
+4.12E-6 
+0 
+End 
+4.12E-40.995  = 
+4.12E-6      –    (4.12 
+E-4    0.005)  = 
+(4.12E-4   0.005)  = 
+ 
+4.0994 E-4 
+2.06 E-6 
+2.06 E-6 
+ 
+ 
+ 
+ 
+ 
+7.8. 
+We test for a first order reaction mechanism: 
+ 
+t in min 
+0 
+60 
+120 
+180 
+240 
+300 
+360 
+ln c ( mol/L) 
+0.722 
+0.507 
+0.293 
+0.074 
+-0.140 
+-0.356 
+-0.580 
+ 
+It gives a linear graph; thus: 
+ 
+a)    t1/2 = 192.5 min; 
+ k = – 0.0036 mol L–1min–1 
+ 
+ 
+7.9.   90 g/L = 0.494 mol/l 
+ 
+thus:  396.7 min 
+ 
+ 
+7.10. 
+DMSA-Pb + 
+Cd2+(aq)    → 
+DMSA-Cd  + 
+Pb2+(aq) 
+ 
+ 
+K  = 
+[DMSA-Cd ]  [Pb2+(aq)]/ [DMSA-Pb] [Cd2+(aq)] 
+ 
+ 
+7.11. 
+ K = KCd  :  KPb  =  1016.5 :  1017.6  =  10-1.1 
+ 
+7.12.   [Pb-DMSA]= 0.0847 mol/L; 
+ 
+[Cd-DMSA]  = 0.0153 mol/L 
+          [Pb2+ ]=  0.0153 mol/L; 
+ 
+ 
+[Cd2+ ] =  0.0347 mol/L  
+
+===== [P21/114] =====
+Vacuum-UV Modification of PDMS 
+8.1 
+ 
+8.2  
+Process 
+Number 
+x-ray photon absorption 
+4 
+-photon absorption 
+5 
+IR-photon absorption 
+1 
+Electron transfer between molecules 2 
+Ionization of a molecule 
+3 
+ 
+8.3 
+Ephoton = h  = h c/ = 6.6261·10-34 J s · 3·108 m·s-1 / 172 · 10-9 m = 1.155·10-18 J 
+For 1 mol photons: Em = NA · Ephoton = 6.0221·1023 mol-1 = 695.4 kJ/mol. Hence, the absorption of one photon 
+is sufficient to break the bond. 
+8.4 
+Lambert-Beer law: A =  l c. We have 3.5 = 1 m ·  c, hence  c = 3.5·106 m-1.  A = ln(I0/Is). If 99% of the 
+light is absorbed, A = ln(1/0.01) = 4.605. The material depth is l = A/( c) = 4.605/3.5·106 = 1.32 m. 
+8.5 
+G = G(·Si) – G(·CH2Si) = -RT lnK = -8.314 J·mol-1·K-1 · 298 K · ln(1/8) = 5.152 kJ/mol. 
+8.6 
+Since 13C and 29Si have low natural abundance, hyperfine splitting from only the protons with spin I = ½ is 
+observed. Two protons lead to three lines.   
+8.7  
+☐ Oxidation reduces the molar extinction coefficient. Thus, more light penetrates into the sample in later 
+pure nitrogen phases and more radicals are formed. 
+(this cannot be the case, as the light is completely absorbed in all cases, see task 1.4) 
+☐ During the whole experiment, radicals are formed with the same rate, but in the presence of oxygen 
+their signal is invisible. 
+(this cannot be the case, since the signal is not immediately restored after switching back to nitrogen and 
+since some signal is seen in the presence of oxygen). 
+
+===== [P22/114] =====
+☒ Oxidation creates sites in the modified polymer that are more susceptible to forming radicals. 
+(this is likely, since radicals are formed faster after the first oxidation period and more radicals are formed 
+at this fast rate after additional oxidation periods) 
+☒ Some of the formed radical sites are stable in the presence of 2% oxygen. 
+(there is clearly a non-zero spin count during the oxidation periods) 
+  
+8.8 
+The irradiated volume is V = 0.26·10-6 m · 1.5·10-4 m2 = 3.9·10-11 m3. The polymer mass is thus m = 950 kg 
+· m-3 · 3.9·10-11 m3 = 3.705·10-8 kg. The molar mass of the PDMS repeat unit is M = (28.09 g/mol + 16.00 
+g/mol + 2·12.01 g/mol + 6·1.0079 g/mol) = 74.16·10-3 kg/mol. The number of irradiated repeat units is 
+thus N = NA · 3.705·10-8 kg / 74.16·10-3 kg/mol = 6.0221·1023 mol-1 · 5.00·10-7 mol = 3.01·1017. The number 
+of ·CH2Si radicals is 2·1015·(8/9) = 1.78·1015. Hence, the percentage of PDMS repeat units that had been 
+that had been transformed into ·CH2Si radicals is 100 % · 1.78·1015 / 3.01·1017 = 0.6 %. 
+ 
+8.9 
+With n(t) = n (1 - e-k t) we have n =  n(t)/ (1 - e-k t). We insert n(t) = 2·1015 and k t = 0.48 and obtain n =  
+5.25·1015. 
+ 
+8.10 
+From nA(1 h) = nA, [1 – exp(-48)] = nB(1 h) = nB, [1 – exp(-4)] we obtain nB, = 1.019·nA,. After 15 min, we 
+have nA(0.25 h) = nA, [1 – exp(-12)]  nA, and nB(0.25 h) = 1.019·nA, [1 – exp(-1)] = 0.644· nA,. Hence, the 
+ratio is RAB = 1/0.644 = 1.55. 
+ 
+8.11 
+The ratio C:Si:H:O is 0.406/12.01:0.356/28.09:0.102/1.0079:0.136/16.00 = 3.98:1.49:11.9:1. We can thus 
+expect an elemental formula (C8Si3H24O2)n. All protons are aliphatic and, given the chemical shifts, 
+probably methyl protons. The number of protons per heavy atoms excludes multiple bonds or a ring. We 
+have 18n protons of one type and 6n protons of the other type. The 18n equivalent protons must be 
+attached to carbon atoms (6n equivalent methyl groups). With n > 1, it is impossible to realize that many 
+equivalent methyl groups. Since there are no splittings in the 1H NMR spectrum, the heavy atoms to which 
+the hydrogen atoms are bound, must be separated by more than one bond. The 6 equivalent methyl 
+groups can be bound only to two silicon atoms. The remaining 6 equivalent protons then must belong to 
+two more methyl groups. Thus, only the following structure is consistent with the spectra and elemental 
+composition: 
+
+===== [P23/114] =====
+ 
+ 
+8.12 
+☐ IR 
+☐ 1H NMR 
+☐ 27SI NMR 
+☒ Determination of molecular mass 
+☐ Elemental analysis 
+The two NMR methods will show only a single signal for any n. The IR spectra may differ in the fingerprint 
+region. However, this region can be interpreted only if the spectra of individual members are already 
+known. Elemental analysis gives the same result for all n. Only determination of molecular mass will 
+distinguish the different oligomers. 
+  
+ 
+
+===== [P24/114] =====
+Exciting Arenes 
+9.1 
+ 
+9.2 
+ 
+9.3 
+ 
+9.4 
+ 
+9.5 
+ 
+ 
+ 
+
+===== [P25/114] =====
+9.6  
+Isotope Number of nuclei 
+1H 
+1 
+14N 
+2 
+One counts 18 = 2·3·3 lines. The number of lines is 
+i (2 ki Ii + 1), where index I runs over all groups of 
+equivalent nuclei, ki is the number of equivalent nuclei in a group, and Ii is the nuclear spin. The nuclear 
+spins are I = ½ for 1H and I = 1 for 14N. The factor 2 can only arise from a single 1H. Factors 3 can arise either 
+from a single 14N or from two equivalent 1H. In the former case, the three lines have the same intensity, 
+in the latter one, they have intensity ratio 1:2:1, which is not observed. Factors 6 or 9 from several 
+equivalent 1H or 14N are also excluded by the intensity ratios. 
+9.7 
+☐ The photon energy alone is sufficient for cleaving the C-H bond. 
+☐ The energy for breaking the C-H bond is supplied by the catalyst. 
+☒ The energy for breaking the C-H bond cannot be discussed separately from bond formation in the same 
+reaction step. 
+☐ The energy for breaking the C-H bond must be supplied by heating the solvent. 
+Ephoton = h  = h c/ = 6.6261·10-34 J s · 3·108 m·s-1 / 439 · 10-9 m = 4.53·10-19 J 
+For 1 mol photons: Em = NA · Ephoton = 6.0221·1023 mol-1 = 273 kJ/mol. Hence, the absorption of one photon 
+is not sufficient to break the bond. The catalyst cannot supply the energy, because it is reformed in the 
+catalytic cycle. Indeed, total energy of bond breaking and formation must be considered, which means 
+that we cannot conclude without further information whether the step is endothermic. 
+9.8 
+(UV) < (green light) < (red light) < (IR) < (microwave) 
+9.9 
+RG = -zFU° = -RT ln K  K = exp[(zFU/(RT)] = exp[96485 C·mol-1 · (-0.3 + 1.2) V/(298 K · 8.314 J·mol-1·K)] 
+= 1.666·1015. 
+9.10  
+If phosphorescence is half as large und quenching conditions, quenching has the same rate as emission. 
+Thus, we have v = k [R] = 1/(8.55·10-7 s) with [R] = 5·10-3 M. We find k = 2.34·108 s-1·M-1. 
+ 
+ 
+
+===== [P26/114] =====
+9.11 
+ 
+ 
+9.12 
+The elemental analysis is normalized to the element with lowest content: N 
+element 
+Mol. mass 
+EA 
+M EAN /MN EA 
+C 
+12.000 
+53.18% 
+16 
+H 
+1.008 
+5.02% 
+18 
+F 
+18.998 
+15.77% 
+3 
+N 
+14.007 
+3.88% 
+1 
+O 
+15.999 
+ 
+ 
+S 
+32.06 
+ 
+ 
+ 
+Mono isotopic mass of the compound is 212.1434. It only contains C,H and N. OR structure in 2.11 solved. 
+The only suitable molecular formula is C15H18N. That leaves C1F3OeSf for the counter ion. 
+(O+S)=100%-53.18%-5.02%-15.77%-3.88%=22.15%  
+f= 
+expected % in EA 
+result 
+1 
+8.88 
+possible 
+2 
+17.76 
+possible 
+3 
+26.64 
+impossible 
+f<3 
+e= 
+ 
+ 
+1 
+4.43 
+possible 
+2 
+8.86 
+possible 
+3 
+13.30 
+possible 
+4 
+17.73 
+possible 
+5 
+21.16 
+possible 
+e<6 
+The sum of both elements must be 21.15%. This is true for  
+CF3OS2-, CF3O3S- and CF3O5- 
+CF3O3S- is known as triflate, CF3O5- has no possible structure and CF3OS2- is not a common organic counter 
+ion 
+ 
+
+===== [P27/114] =====
+9.13 
+ 
+9.14 
+3 
+9.15 
+1H NMR: 7: CH3 s; piperidine ring: CH2 multi, CH2 multi; phenyl ring: CH d, CH dd, CH d  
+13C NMR: 12 
+ 
+ 
+ 
+
+===== [P28/114] =====
+Unusual Fluorine Compounds 
+ 
+10.1.  
+ 
+ 
+10.2. The angle C-Se-F is smallest due to the strong repulsion by the Se=O electron-pairs domain (calculated 
+angles: C-Se-F = 90.6°; O-Se-F = 106.3°; C-Se-O = 103.9°) 
+ 
+10.3. The geometry is given with respect to the arrangement of atoms. The geometry with respect to 
+electron-pair domains is given in parentheses. 
+ 
+ 
+10.4. 
+For B, the smallest multiple of the molecular weight 𝑀𝑊𝑛 is computed as  
+ 
+ 𝑀𝑊𝑛=
+𝑀(𝑆)
+𝜔(𝑆) =
+32.06 g mol−1
+0.4748
+= 67.51 g mol−1, 
+ 
+subtracting the molecular weight of the known element sulfur, we draw the conclusion that the 
+remaining weight corresponds to one equivalent of chlorine: 
+ 
+67.51 g mol−1 − 32.06 g mol−1 = 35.45 g mol−1 ⇒ (SCl)𝑛 
+
+===== [P29/114] =====
+ 
+Now, we can formulate formulae for each 𝑛 until we find a chemically feasible structure (i.e. the Lewis 
+structure can be drawn in a way to obtain a theoretically stable molecule): 
+ 
+n = 1: SCl not feasible 
+n = 2: S2Cl2 is a chemically feasible structure (see also 6.) 
+ 
+For C, the molecule must contain sulfur. With the given molecular weight small reasonable products can 
+be excluded: 
+ 
+ 
+ 
+SCl2 + Cl2 + 4 KF →SF4 + 4 KCl  
+(1) 
+3 SCl2 + 4 KF →SF4 + S2Cl2 + 4 KCl 
+(2) 
+ArH + S2Cl2 →ArSSAr + 2 HCl 
+ 
+(3a) 
+ArSSAr + 3 Cl2 + 6 KF →ArSF3 + 6 KCl 
+(3b) 
+ 
+ 
+10.5. 
+Disproportionation (sulfur is both oxidized, S(+II) to S(+IV), and reduced, S(+II) to S(+I)) 
+ 
+10.6. 
+Structure B-b is known only in the case of S2F2: 
+ 
+ 
+ 
+ 
+10.7. Both compounds have a trigonal bipyramidal geometry with respect to the valence-shell electron-pair 
+domains. The non-bonding electron pair at the sulfur atom in both compounds as well as the Aryl 
+substituent in Fluolead are in an equatorial position. 
+
+===== [P30/114] =====
+ 
+ 
+ 
+10.8.  
+ 
+
+===== [P31/114] =====
+Dynamic Phosphorus and Arsenic Compounds 
+ 
+11.1. 
+(S)-2, (R)-ent-2 
+ 
+11.2. 
+The Arrhenius equation is used to describe the dependence of the reaction rate constant as a 
+function of temperature and the activation energy and is an empirical law. The Eyring equation is similar 
+to that but uses a statistical mechanical treatment and transition-state model to find an expression for 
+the temperature-dependence of a rate constant. In the exam, it will be clearly stated which treatment 
+should be used (Eyring or Arrhenius): 
+ 
+𝛥𝐺𝑒𝑛
+‡ = 𝑅𝑇𝑙𝑛( 𝑘𝐵𝑇
+𝑘𝑒𝑛ℎ) ⇔𝑘𝐵𝑇
+𝑘𝑒𝑛ℎ = 𝑒
+𝛥𝐺𝑒𝑛
+‡
+𝑅𝑇⇔𝑘𝑒𝑛=
+𝑘𝐵𝑇
+ℎ 𝑒
+𝛥𝐺𝑒𝑛
+‡
+𝑅𝑇
+   
+with  𝑇= 100 + 273.15 = 373.15 K  and 𝛥𝐺𝑒𝑛
+‡ = 37.3 kcal mol−1 ⋅4.184 kJ kcal−1 ⋅ 1000 J kJ−1 =
+ 156000 J mol−1 ∶ 
+𝑘𝑒𝑛=
+𝑘𝐵𝑇
+ℎ 𝑒
+𝛥𝐺𝑒𝑛
+‡
+𝑅𝑇
+= 𝑘𝑒𝑛=
+1.38 · 10−23 J K−1 373.15 K
+6.63 · 10−34 J s−1 e
+156000 J mol−1
+8.314 J mol−1K−1⋅373.15 K
+= 1.13 ⋅10−9 s−1 
+𝑘𝑒𝑛 is thus equal to 1.13 ⋅10−9 𝑠−1. 
+ 
+11.3. 
+For first order kinetics, the rate law is described as: 
+𝑣𝑟𝑎𝑐= −𝑘𝑟𝑎𝑐⋅[2] ⋅𝑡 = 𝑑[2]
+𝑑𝑡⇔ln([2](𝑡)) = ln([2]0) −𝑘𝑟𝑎𝑐⋅𝑡 
+for the half-life, 𝑙𝑛([2](𝑡1/2)) = 𝑙𝑛(
+[2]0
+2 ) and thus 
+𝑙𝑛([2]0
+2 ) = 𝑙𝑛([2]0) −𝑘𝑟𝑎𝑐⋅𝑡1/2 ⇔ 𝑡1/2 = 𝑙𝑛(2)
+𝑘𝑟𝑎𝑐
+= 𝑙𝑛(2)
+2 𝑘𝑒𝑛
+ 
+with this, the half-life is computed from the rate constant calculated in II. (the temperature stays the 
+same) as 
+𝑡1/2 = 
+𝑙𝑛(2)
+2 ⋅1.13 ⋅10−9s−1 = 3.07 ⋅108s = 3560 d = 9.74 a 
+The half-life for the racemization process is thus equal to 9.74 years. 
+ 
+11.4. 
+The enantiomeric excess is described as 𝑒𝑒(%) =
+|[𝑆]−[𝑅]|
+[𝑆]+[𝑅] ⋅100%, where [𝑆] and [𝑅] stands for 
+the concentration of the enantiomers. In equilibrium, i.e. when 𝑡→∞, we obtain a racemic mixture of 
+50% [𝑆] and 50% (𝑒𝑒 = 0). In other words, when the concentration of the enantiomerically pure [𝑆] 
+sample was [𝐴]0, in equilibrium, [𝐴]∞=
+1
+2 [𝐴]0. 
+ 
+ 
+ 
+ 
+
+===== [P32/114] =====
+To determine [𝐴]𝑡, we express [𝑆] as  [𝐴]𝑡 and  [𝑅] as  [𝐴]0 −[𝐴]𝑡, so that 
+𝑒𝑒 = |[𝑆] −[𝑅]|
+[𝑆] + [𝑅] = |[𝐴]𝑡 −([𝐴]0 −[𝐴]𝑡)|
+[𝐴]0 −[𝐴]𝑡+ [𝐴]𝑡
+= |2[𝐴]𝑡 −[𝐴]0|
+[𝐴]0
+ 
+ 
+⇔[𝐴]𝑡= [𝐴]0
+2 (1 + 𝑒𝑒) 
+Inserting this into the original expression for the integrated rate law yields 
+𝑙𝑛([𝐴]𝑡−[𝐴]∞
+[𝐴]0 −[𝐴]∞
+) = 𝑙𝑛(
+[𝐴]0
+2 (1 + 𝑒𝑒) −1
+2 [𝐴]0
+[𝐴]0 −1
+2 [𝐴]0
+) = 𝑙𝑛(
+1
+2 [𝐴]0(1 + 𝑒𝑒−1)
+1
+2 [𝐴]0
+)
+= 𝑙𝑛(𝑒𝑒) = −2 ⋅𝑘𝑒𝑛⋅𝑡𝑒𝑒 
+The rate constant is the same as derived in 2., as the temperature remains constant. 
+ 
+With that, we obtain 
+𝑡𝑒𝑒(%) = 𝑙𝑛(𝑒𝑒)
+−2 ⋅𝑘𝑒𝑛
+⇒ 𝑡90 =
+𝑙𝑛(0.9)
+−2 ⋅1.13 ⋅10−9 s−1 = 4.66 ⋅107 s = 539 d = 1.48 a 
+The time required to get to an ee of 90%, therefore, is equal to 539 days. This is in accordance with our 
+previous result in V., as 𝑡90 < 𝑡1/2. 
+ 
+11.5. 
+ 
+ 
+ 
+11.6. 
+Two signals for both isomers. However, the relative intensities and multiplicities (if recorded 
+without decoupling) differ. 
+ 
+11.7. 
+𝛥𝐺0 = −𝑅⋅𝑇⋅ln(𝐾) ⇔ 𝐾= 𝑒−𝛥𝐺0
+𝑅⋅𝑇 
+with  𝑇= 298.15 𝐾  (standard conditions), 𝑅= 8.314 J mol−1K−1 andΔG0 = 4.24 kcal mol−1 ⋅
+4.184 kJ kcal−1 ⋅ 1000 J kJ−1 = 17740 J mol−1 ∶ 
+𝐾= 𝑒−𝛥𝐺0
+𝑅⋅𝑇= 𝑒
+−
+17740 J mol−1
+8.314 J mol−1K−1 ⋅298.15 K = 7.80 ⋅10−4 
+ 
+The equilibrium constant of such an isomerization process is thus equal to 7.80 ⋅10−4. 
+ 
+ 
+
+===== [P33/114] =====
+The equilibrium composition could be calculated starting from only the preferred isomer: 
+Isomer 
+Major 
+Minor 
+Initial 
+1 
+0 
+Final 
+1-x 
+x 
+ 
+With the definition 𝐾= [minor]/[major], it follows that: 
+𝐾=
+𝑥
+1−𝑥 → 𝑥=
+𝐾
+1+𝐾≅𝐾= 7.80 ⋅10−4. Given the small K, the minor isomer makes up for only 0.08 
+mol% in equilibrium under standard conditions. 
+ 
+11.8. 
+For the Arrhenius treatment, we use the relation 𝑙𝑛(𝑘) = 𝑙𝑛(𝐴) − 
+𝐸𝑎
+𝑅𝑇, where 𝐸𝑎 = 𝛥𝐺‡ . 
+With two data points accessible, we can describe the difference as 
+𝑙𝑛(𝑘1) −𝑙𝑛(𝑘2) = 𝑙𝑛(𝑘1
+𝑘2
+) = −𝛥𝐺‡
+𝑅
+( 1
+𝑇1
+−1
+𝑇2
+) 
+and thus 
+𝛥𝐺‡ = −𝑅⋅𝑙𝑛(𝑘1
+𝑘2
+) ( 1
+𝑇1
+−1
+𝑇2
+)
+−1
+= −8.314 J mol−1K−1 ⋅𝑙𝑛(1.78
+5.47 ⋅10−5s−1
+10−5s−1) (
+1
+333 K −
+1
+363 K)
+−1
+= 37.6 kJ mol−1 
+As the rate constant is expressed in units of s−1, the reaction follows a first-order rate law. 
+ 
+11.9. 
+Diastereoisomers 
+ 
+
+===== [P34/114] =====
+Solution – From Curves to Straight Lines 
+A. Ideal gas law 
+ 
+12.1 
+Ideal gas law: PV
+nRT
+=
+. Thus, the linear graph would be
+1
+P
+nRT V
+=
+
+ with coordinates P vs. 1
+V . 
+As the other solution, the logarithmic form is also a linear function: ln
+ln(
+)
+ln
+P
+nRT
+V
+=
+−
+ with the 
+coordinates ln P vs. lnV . 
+12.2 
+ 
+For the linear equation, 
+1
+P
+nRT V
+=
+
+ the slope is tg
+nRT
+=
+. For abscissa and ordinate, we have 
+the interception at (0;0). If T rises, tgα also increases, so the graph keeps the same interception at 
+(0;0) while rotating counterclockwise.  
+For the logarithmic function, ln
+ln(
+)
+ln
+P
+nRT
+V
+=
+−
+ the slope is 
+1
+tg= −. The x- and y-intercepts are 
+both ln(
+)
+nRT . At higher temperatures, the slope remains unchanged, while the graph lifts up due 
+to higher values of intercepts. 
+12.3 
+At high pressure, the molecules are close enough to each other, thus, a model of an ideal gas (i.e., 
+non-interacting molecules) is not applicable. And real gas equation cannot be linearized. 
+2 (
+)
+m
+m
+a
+P
+V
+b
+RT
+V
+
+
++
+−
+=
+
+
+
+
+ 
+B. Equilibrium constant 
+ 
+12.4 
+The Van’t Hoff equation: ln
+·
+ 
+1
+ 
+o
+o
+H
+S
+K
+R
+R
+T
+
+
+
+= −
++
+
+
+
+
+
+. In short temperature ranges, when enthalpy 
+and entropy changes are practically independent of temperature, the linear form is ln
+1
+T
+K
+f 
+
+
+
+=
+
+
+. 
+12.5 
+The correct answers are: 
+c) Clausius–Clapeyron equation for phase equilibrium (liquid–gas):  
+· 1
+ln
+ 
+ 
+o
+vap
+P
+T
+C
+H
+R
+
+
+=
+
+
+
+
+−
++
+
+, 
+o
+vap
+H
+tg
+R
+
+
+= −
+ 
+f) Arrhenius equation:  
+ln
+ln
+1
+·
+a
+E
+k
+A
+R
+T
+
+
+
+
+
+=
+
+−
+, 
+a
+E
+tg
+R
+= −
+ 
+ 
+
+===== [P35/114] =====
+ 
+12.6 
+Indeed, as K depends directly on 
+o
+G
+
+ which is defined at constant pressure, 
+0
+dK
+dP =
+, thus 
+( )
+K
+f P
+=
+ is itself a linear function with the slope 
+0
+tg=
+. In fact, any other set of axes, where y-
+axis is a function of K and x-axis is the function of P, can be chosen in this case to represent a linear 
+graph with the slope 0 as well. 
+C. Example mathematical function 
+12.7 
+The completed table: 
+No. 
+Linearized equation 
+Slope 
+Horizontal 
+intercept 
+Vertical 
+intercept 
+1 
+1
+x
+b
+x
+y
+a
+a
+=
++
+ 
+1/a 
+–b 
+b/a 
+2 
+1
+1
+1
+b
+y
+a x
+a
+=
+
++
+ 
+b/a 
+–1/b 
+1/a 
+3 
+y
+y
+b
+a
+x
+= −
++
+ 
+–b 
+a/b 
+a 
+ 
+D. Helix function 
+12.8 
+The helix height is the z value as the initial point of the function has z = 0. When the helix completes 
+one turn the length projection on the horizontal XY-plane is a complete circle with the radius r and, 
+thus, circumference 2πr. Having the helix angle α as a parameter, we could find the height of one 
+turn (known as pitch): p = 2πr·tgα. If the helix has N turns (N = β/2π), the total height is z = N·p = 
+β·r·tgα. 
+12.9 
+As tgα ≈ α for very small values of α, the height z will be a linear function of α·β at any β values and 
+very small values of α. 
+12.10 
+The linearization of z as a function of x or y is not possible: z depends linearly on β, while x = r·sinβ 
+represents a periodic function (similarly for y). We can write that β = arcsin(x/r) and 
+z = arcsin(x/r)·r·tgα, but we will obtain multiple possible values of z for any given value of x ≤ r (or y 
+≤ r), which can also be seen directly from the figure. Therefore, we can’t perform this linearization 
+as for any linear function, only one value corresponds to one argument (and vice versa). 
+12.11 
+
+===== [P36/114] =====
+The height of the DNA molecule is z = N·p = N·2π·r·tgα. The length L of one DNA chain is L = z/sinα = 
+N·2π·r/cosα = 2023·2π·20/cos(20°) = 270533 (Å). Having two helixes in the DNA molecule, the total 
+length is 2L = 541066 Å, i.e., ca. 0.054 mm. 
+ 
+
+===== [P37/114] =====
+Solution – Sweet Michaelis-Menten Kinetics 
+13.1 
+Let us write down the concentrations of the intermediates and reaction rate constants as follows: 
+3
+1
+2
+4
+1
+2
+3
+4
+[ ]
+[ ];
+[ ]
+[ ];
+[
+]
+[ ];
+[ ]
+[
+]
+k
+k
+k
+k
+B
+A
+C
+B
+D
+C
+A
+D
+k
+k
+k
+k
+−
+−
+−
+−
+=
+=
+=
+=
+ 
+Deriving [ ]
+A , we obtain: 
+3
+3
+3
+4
+4
+4
+2
+4
+2
+1
+4
+4
+3
+4
+3
+2
+4
+3
+2
+1
+[ ]
+[ ]
+[ ]
+[ ]
+[ ]
+k
+k
+k
+k
+k
+k
+k
+k
+k
+k
+A
+D
+C
+B
+A
+k
+k
+k
+k
+k
+k
+k
+k
+k
+k
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+=
+=
+=
+=
+ 
+From this, it follows that the product of the rate constants clockwise is equal to the product of 
+the rate constants anti-clockwise: 
+1 2
+3
+4
+1
+2
+3
+4
+k k k k
+k k k k
+−
+−
+−
+−
+=
+ 
+13.2 
+From the detailed balance property, it follows that: 
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+200M s
+40s
+100s
+40M s
+100s
+100s
+k
+k
+−
+−
+−
+−
+−
+−
+−
+−
+−
+
+
+
+=
+
+
+
+ 
+1
+3
+1
+3
+1
+1
+800000M s
+400000M s
+k
+k
+−
+−
+−
+−
+−
+
+=
+
+ 
+1
+3
+1
+1
+3
+1
+400000M s
+1
+800000M s
+2
+k
+k
+−
+−
+−
+−
+−
+=
+=
+ 
+To calculate the equilibrium constant from the detailed balance, we have the following: 
+1
+1
+[ ]
+1
+[ ]
+2
+eq
+eq
+eq
+P
+k
+K
+S
+k−
+=
+=
+=
+ 
+As 
+1
+eq
+K
+, the reverse rate constant is higher than the forward: 
+1
+1
+k
+k
+−
+. Thus, the equilibrium 
+lies towards the formation of the substrate, i.e., the backward reaction. 
+The given ratio [ ]
+10
+[ ]
+free
+free
+P
+S
+=
+ with respect to Keq indicates only that according to Le Chatelier’s 
+principle, in order to keep 
+0.5
+eq
+K
+=
+, the same will decrease, i.e., the net flow will be 
+→
+P
+S. 
+13.3 
+Using steady-state approximation, we can write the following expressions for the absolute flows 
+at each step: 
+0
+1
+[ ][ ]
+[
+]
+a
+d
+J
+k E S
+k ES
+=
+−
+ 
+1
+1
+1
+[
+]
+J
+k ES
+=
+ 
+
+===== [P38/114] =====
+2
+2
+2
+[
+]
+J
+k ES
+=
+ 
+3
+3
+3
+[
+]
+J
+k ES
+=
+ 
+At steady state, individual absolute flows Ji are equal to the general absolute flow J: 
+0
+1
+2
+3
+J
+J
+J
+J
+J
+=
+=
+=
+=
+. Each intermediate can be expressed as [
+]
+i
+i
+J
+ES
+k
+=
+ (
+1 3
+i = −). For the 
+considered reaction 
+→
+S
+P under the given conditions, the general flow has the same value as 
+the reaction rate v, which is defined as the rate of formation of product P, thus, 
+0
+0
+[ ]
+[ ]
+[ ]
+[ ]
+cat
+M
+v
+J
+S
+j
+k
+E
+E
+K
+S
+=
+=
+=
++
+. 
+The concentration of an enzyme can be expressed as follows: 
+0
+1
+1
+[ ][ ]
+[
+]
+[ ][ ]
+a
+d
+a
+d
+J
+J
+J
+k E S
+k
+ES
+k E S
+k k
+=
+=
+−
+=
+−
+ 
+1
+1
+1
+[ ]
+[ ]
+[ ]
+d
+d
+a
+a
+J
+J
+k
+k
+k
+k
+J
+E
+k S
+k S
+k
++
+
+
++
+=
+=
+
+
+
+
+ 
+From mass balance, it follows that: 
+0
+1
+2
+3
+[ ]
+[ ] [
+] [
+] [
+]
+E
+E
+ES
+ES
+ES
+=
++
++
++
+ 
+1
+1
+0
+1
+1
+2
+3
+1
+1
+2
+3
+1
+1
+1
+1
+[ ]
+[ ]
+[ ]
+d
+d
+a
+a
+k
+k
+k
+k
+J
+J
+J
+J
+E
+J
+k S
+k
+k
+k
+k
+k S
+k
+k
+k
+k
+
+
+
+
+
+
++
++
+=
++
++
++
+=
++
++
++
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+1
+2
+3
+1
+0
+1
+1
+1
+2
+3
+1
+1
+2
+3
+1
+[ ]
+1
+1
+1
+1
+[ ]
+1
+1
+1
+1
+[ ]
+1
+1
+1
+[ ]
+d
+d
+a
+a
+S
+k
+k
+k
+J
+j
+k
+k
+E
+k
+k
+S
+k S
+k
+k
+k
+k
+k k
+k
+k
+k
++
++
+=
+=
+=
++
+
+
++
++
++
++
++
+
+
+
+
+
+
++
++
+
+
+
+
+ 
+ 
+Considering the general form of the MM rate equation as: 
+0
+[ ]
+[ ]
+[ ]
+cat
+M
+J
+S
+j
+k
+E
+K
+S
+=
+=
++
+ 
+It follows that: 
+1
+2
+3
+1
+1
+1
+1
+cat
+k
+k
+k
+k
+=
++
++
+ 
+
+===== [P39/114] =====
+ 
+13.4 
+In case 𝐾𝑀≫[𝑐ℎ𝑜𝑐𝑜𝑙𝑎𝑡𝑒], the relative flow is the product of substrate concentration and catalytic 
+efficiency ε: 
+[ ]
+[ ]
+[ ]
+[ ]
+cat
+cat
+M
+M
+S
+S
+j
+k
+k
+S
+K
+S
+K
+
+=
+
+=
++
+ 
+In case 𝐾𝑀≪[𝑐ℎ𝑜𝑐𝑜𝑙𝑎𝑡𝑒], e.g., when Michi as the enzyme is completely “saturated” with 
+chocolates as substrates, the relative flow becomes equal to the 
+cat
+k
+, i.e., turnover number 
+(TON): 
+[ ]
+[ ]
+[ ]
+[ ]
+cat
+cat
+cat
+M
+S
+S
+j
+k
+k
+k
+TON
+K
+S
+S
+=
+
+=
+=
++
+ 
+ 
+13.5 
+As there was a relatively big number of chocolates in the Magic Box, Michi can be treated as 
+completely “saturated” with chocolates. Thus, the ratio of relative flows is equal to the ratio of 
+kcat,i. The fact that Michi produced n times more X chocolate papers than Y in one year implies 
+that the ratio of flows is n as well: 
+,
+,
+cat X
+X
+Y
+cat Y
+k
+j
+n
+j
+k
+=
+=
+ 
+The sum of Michi’s kcat for X and Y is 2 week–1, or 2·52.5 = 105 year–1, which means that he ate 
+105 chocolates in total in one year: 
+1
+,
+,
+105 year
+cat X
+cat Y
+k
+k
+−
++
+=
+. Knowing that n is an integer two-
+digit number, there are only 3 valid options: a) n = 102/3 = 34; b) n = 100/5 = 20; c) n = 98/7 = 14. 
+Let’s consider that initially, there were 2m chocolates in the Magic Box, i.e., m chocolates of each 
+brand. Considering the first option, the ratio between chocolates left in the Magic Box after one 
+year: 
+3
+1.150
+102
+Y
+X
+N
+m
+N
+m
+−
+=
+=
+−
+ 
+From this equation, we obtain m = 762. Thus, the total initial number of chocolates in the Magic 
+Box was 2m = 1524. Other options don’t give integer values of m. That means that the ratio of 
+chocolate papers and, therefore, flows is n = 34. 
+
+===== [P40/114] =====
+Solution - Enzymes that have Everything “in Order” 
+14.1 
+a) Rapid equilibrium for the formation of EA:
+1
+1
+[ ][ ]
+[ ]
+[
+]
+[
+]
+[ ]
+K
+E
+A
+K
+E
+EA
+EA
+A
+=
+
+=
+ 
+Steady state for complex EAB: 
+2
+2
+3
+2
+3
+1
+2
+3
+2
+2
+3
+2
+2
+[
+]
+0
+[
+][ ]
+(
+)[
+]
+(
+)
+[
+][ ]
+[
+]
+[
+]
+[
+]
+[ ]
+[
+]
+[ ]
+[ ][ ]
+d EAB
+k EA B
+k
+k
+EAB
+dt
+k
+k
+K k
+k
+k EA B
+EAB
+EA
+EAB
+E
+EAB
+k
+k
+k B
+k A B
+−
+−
+−
+−
+=
+=
+−
++
++
++
+=
+
+=
+
+=
++
+ 
+b) Using mass balance for enzyme: 
+1
+2
+3
+2
+3
+0
+2
+2
+1
+2
+3
+2
+3
+0
+2
+2
+(
+)
+[ ]
+[ ] [
+] [
+]
+1 [
+]
+[ ][ ]
+[ ]
+[
+]
+1
+(
+)
+[ ]
+1
+[ ][ ]
+[ ]
+EAB
+K k
+k
+k
+k
+E
+E
+EA
+EAB
+EAB
+k A B
+k B
+EAB
+K k
+k
+k
+k
+E
+k A B
+k B
+
+−
+−
+−
+−
+
+
++
++
+=
++
++
+=
++
++
+
+
+
+
+=
+=
++
++
++
++
+ 
+c) Initial rate of products formation: 
+3
+0
+3
+3
+0
+1
+2
+3
+2
+3
+2
+2
+[ ]
+[
+]
+[ ]
+(
+)
+1
+[ ][ ]
+[ ]
+EAB
+k E
+v
+k EAB
+k
+E
+K k
+k
+k
+k
+k A B
+k B
+
+−
+−
+=
+=
+=
++
++
++
++
+ 
+14.2 
+The statements: 
+a) If the concentration of A is kept constant (c0), the initial rate increases with increasing 
+[B] and has a minimum value vmin = 0 M·s–1 and a maximum value (vmax), which doesn’t depend 
+on c0. 
+b) If the concentration of B is kept constant (c0), the initial rate increases with increasing 
+[A] and has a minimum value vmin = 0 M·s–1 and a maximum value (vmax), which depends on c0. 
+ 
+ 
+
+===== [P41/114] =====
+14.3 
+Deriving the expressions for vmax: 
+a) If [A] is kept constant (cA,0): 
+3
+0
+3
+0
+1
+2
+3
+2
+3
+2
+3
+1
+2
+,0
+2
+2
+,0
+max
+3
+0
+[ ]
+[ ]
+(
+)
+1
+1
+1
+[ ]
+[ ]
+[ ]
+([ ]
+)
+[ ]
+A
+A
+k E
+k E
+v
+K k
+k
+k
+k
+k
+k
+K
+k c
+B
+k B
+k B
+c
+v
+v B
+k E
+−
+−
+−
+=
+=
++
++
+
+
++
++
++
++
++
+
+
+
+
+
+
+=
+→=
+ 
+b) If [B] is kept constant (cB,0): 
+3
+0
+1
+2
+3
+2
+3
+2
+,0
+2
+,0
+3
+0
+max
+2
+3
+2
+,0
+[ ]
+(
+)
+1
+[ ]
+[ ]
+([ ]
+)
+1
+B
+B
+B
+k E
+v
+K k
+k
+k
+k
+k A c
+k c
+k E
+v
+v A
+k
+k
+k c
+−
+−
+−
+=
++
++
++
++
+=
+→=
++
++
+ 
+14.4 
+Classical Michaelis–Menten equation for a substrate S: 
+max
+max
+[ ]
+[ ]
+1
+[ ]
+M
+M
+v
+S
+v
+v
+K
+K
+S
+S
+=
+=
++
++
+ 
+a) Michaelis constant KM if [A] is kept constant (c0): 
+3
+0
+max
+max
+2
+3
+2
+3
+1
+1
+2
+,0
+2
+,0
+2
+3
+1
+2
+,0
+[ ]
+1
+1
+1
+1
+1
+[ ]
+[ ]
+[ ]
+1
+M
+A
+A
+M
+A
+k E
+v
+v
+v
+K
+k
+k
+k
+k
+K
+K
+B
+k B
+c
+k B
+c
+k
+k
+K
+K
+k
+c
+−
+−
+−
+=
+=
+=
+
+
+
+
++
++
++
++
++
++
++
+
+
+
+
+
+
+
+
+
+
+
+
+
+
++
+=
++
+
+
+
+
+
+
+ 
+b) From 3b follows: 
+2
+3
+3
+0
+max
+2
+,0
+[ ]
+1
+B
+k
+k
+k E
+v
+k c
+−
+
+
++
+=
++
+
+
+
+
+
+
+ 
+Michaelis constant KM if [B] is kept constant (c0): 
+
+===== [P42/114] =====
+2
+3
+max
+2
+,0
+3
+0
+max
+1
+2
+3
+2
+3
+1
+2
+3
+2
+3
+1
+2
+3
+2
+3
+2
+,0
+2
+,0
+2
+,0
+2
+,0
+2
+,0
+2
+,0
+max
+2
+3
+2
+1
+2
+3
+2
+,0
+1
+[ ]
+(
+)
+(
+)
+(
+)
+1
+1
+1
+1
+[ ]
+[ ]
+[ ]
+(
+)
+[ ]
+B
+B
+B
+B
+B
+B
+B
+B
+k
+k
+v
+k c
+k E
+v
+v
+K k
+k
+k
+k
+K k
+k
+k
+k
+K k
+k
+k
+k
+k A c
+k c
+k A c
+k c
+k A c
+k c
+v
+k
+k
+k
+K k
+k
+k A c
+−
+−
+−
+−
+−
+−
+−
+−
+−
+
+
++
++
+
+
+
+
+
+
+=
+=
+=
+=
+
+
+
+
+
+
++
++
++
++
++
++
++
++
++
++
++
++
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
++
++
++
+max
+max
+max
+,0
+2
+,0
+1
+2
+3
+1
+2
+3
+2
+3
+2
+,0
+2
+,0
+2
+,0
+2
+3
+2
+,0
+(
+)
+(
+)
+1
+1
+1
+1
+[ ]
+(
+)[ ]
+[ ]
+B
+B
+M
+B
+B
+B
+B
+v
+v
+v
+c
+k c
+K k
+k
+K
+K k
+k
+A
+k
+k
+k c
+A
+k c
+k A c
+k
+k
+k c
+−
+−
+−
+−
+=
+=
+=
++
++
++
++
++
+
++
++
++
++
++
+1
+2
+3
+2
+3
+2
+,0
+(
+)
+M
+B
+K k
+k
+K
+k
+k
+k c
+−
+−
++
+=
++
++
+ 
+14.5 
+Substrate inhibition of EA with another molecule of A takes place (equilibrium is also assumed) 
+– one additional step: 
+2
+[
+][ ]
+[
+]
+i
+i
+k
+k
+i
+I
+i
+k
+EA A
+K
+k
+EA
+−
+−
+⎯⎯→
++
+⎯⎯
+=
+=
+2
+EA
+A
+EA
+ 
+14.6 
+Derivation of initial rate in case of substrate inhibition: 
+1
+2
+3
+2
+3
+2
+2
+2
+(
+)
+[
+][ ]
+[ ]
+[
+];
+[
+]
+[
+];
+[
+]
+[ ][ ]
+[ ]
+I
+K k
+k
+k
+k
+EA A
+E
+EAB
+EA
+EAB
+EA
+k A B
+k B
+K
+−
+−
++
++
+=
+=
+=
+ 
+1
+2
+3
+2
+3
+0
+2
+2
+2
+(
+)
+[ ]
+[ ]
+[ ] [
+] [
+] [
+]
+[
+]
+1
+1
+[ ][ ]
+[ ]
+I
+K k
+k
+k
+k
+A
+E
+E
+EA
+EA
+EAB
+EAB
+k A B
+k B
+K
+−
+−
+
+
+
+
++
++
+=
++
++
++
+=
++
++
++
+
+
+
+
+
+
+
+
+
+
+0
+1
+2
+3
+2
+3
+2
+2
+[
+]
+1
+[ ]
+(
+)
+[ ]
+1
+1
+[ ][ ]
+[ ]
+EAB
+I
+EAB
+E
+K k
+k
+k
+k
+A
+k
+A B
+k B
+K
+
+−
+−
+=
+=
+
+
++
++
++
++
++
+
+
+
+
+ 
+3
+0
+3
+0
+3
+3
+0
+1
+2
+3
+2
+3
+2
+3
+1
+2
+2
+2
+[ ]
+[ ]
+[
+]
+[ ]
+(
+)
+[ ]
+[ ]
+1
+1
+1
+1
+[ ][ ]
+[ ]
+[ ]
+[ ]
+EAB
+I
+I
+k E
+k E
+v
+k EAB
+k
+E
+K k
+k
+k
+k
+k
+k
+K
+A
+A
+k A B
+k B
+K
+k B
+A
+K
+
+−
+−
+−
+=
+=
+=
+=
+
+
+
+
++
++
++
++
++
++
++ +
++
+
+
+
+
+
+
+
+
+ 
+In the case of a constant concentration of B ([B]0), the expression for v has a maximum when 
+the denominator and, hence, 
+1
+[ ]
+[ ]
+I
+K
+A
+A
+K
++
+ is at a minimum. With a given hint, this happens when: 
+
+===== [P43/114] =====
+max
+1
+max
+1
+max
+[ ]
+[ ]
+[ ]
+I
+I
+A
+K
+A
+K K
+A
+K
+=
+
+=
+ 
+Thus, the maximum rate is: 
+3
+0
+max
+2
+3
+1
+2
+0
+[ ]
+1
+2
+1
+[ ]
+I
+k E
+v
+k
+k
+K
+k B
+K
+−
+=
+
+
++
++
++
+
+
+
+
+ 
+And the constants: 
+3
+0
+3
+0
+max
+2
+3
+1
+0
+2
+0
+2
+3
+1
+2
+[ ]
+[ ]
+(1
+2 ) 1
+1
+2
+1
+[ ]
+[ ]
+,
+I
+I
+k E
+k E
+v
+k
+k
+K
+B
+k B
+K
+k
+k
+K
+k
+K
+
+
+
+
+−
+−
+=
+=
+
+
++
++
++
++
++
+
+
+
+
++
+=
+=
+ 
+ 
+ 
+
+===== [P44/114] =====
+16O/18O Isotope Exchange 
+15.1. 
+ 
+α is number of 18O atoms divided by total number of all oxygen atoms 
+𝛼=
+𝑓36 + 1
+2 𝑓34
+𝑓36 + 𝑓34 + 𝑓32
+= 𝑓36 + 1
+2 𝑓34 
+15.2. 
+ 
+From 
+𝛼= 𝑓36 +
+1
+2 𝑓34 
+can 
+get 
+𝑓36 = 𝛼−
+1
+2 𝑓34. 
+Since 
+𝑓36 + 𝑓34 + 𝑓32 = 1, 
+𝑓32 = 1 −𝑓36 −𝑓34 = 1 −(𝛼−1
+2 𝑓34) −𝑓34 = 1 −𝛼−1
+2 𝑓34 
+15.3. 
+ 
+𝛥𝑟𝐺298
+0
+= 𝛥𝐻298
+0
+−298 ∗𝛥𝑆298
+0
+= −298 𝐾∙11.3 𝐽∙𝑚𝑜𝑙−1 ∙𝐾−1 = −3.43 𝑘𝐽∙𝑚𝑜𝑙−1 
+𝐾= 𝑒
+−𝛥𝑟𝐺298
+0
+𝑅𝑇
+= 𝑒
+−𝛥𝑟𝐻298
+0
+𝑅𝑇
+· 𝑒
+𝛥𝑟𝑆298
+0
+𝑅
+= 𝑒0 · 𝑒2𝑙𝑛2 = 4 
+The change in enthalpy is equal to zero. Therefore, at any temperature 𝐾= 𝑒
+𝛥𝑟𝑆298
+0
+𝑅
+= 4. Same 
+conclusion origins from Chatelier's principle. 
+ The constant increases with increase in temperature. 
+ The constant decreases with increase in temperature. 
+✓ Temperature has no effect on the constant. 
+15.4. 
+ 
+In the course of reaction 𝑥 mole of both 16O2 and 18O2 are transformed into 2·x mole of 16O18O.  
+The total amount of oxygen remains constant and equal to 1 mole, therefore at equilibrium fraction of 
+16O2 and 18O2 are equal to 0.5 −𝑥, fraction of 16O18O is equal to 2𝑥. 
+𝐾= (𝑓34
+𝑒𝑞)
+2
+𝑓36
+𝑒𝑞∙𝑓32
+𝑒𝑞=
+(2𝑥)2
+(0.5 −𝑥) ∙(0.5 −𝑥) = 4 
+Taking square roots from both sides 
+2 =
+2𝑥
+0.5 −𝑥; 𝑥= 0.25 
+𝑓36 = 𝑓32 = 0.5 −0.25 = 0.25;𝑓34 = 0.25 ∗2 = 0.5 
+𝛼=
+𝑁(
+O
+18 )
+𝑁(
+O
+18 ) + 𝑁(
+O
+16 ) =
+𝑁(
+O
+18 )
+𝑁(
+O
+18 ) + 𝑁(
+O
+16 ) =
+0.25 ∙2 + 0.5 ∙1
+(0.25 ∙2 + 0.5 ∙1) + (0.5 ∗1 + 0.25 ∙2) = 0.5  
+System at equilibrium contains 50% of 16O18O, 25% of 16O2 and 25% of 18O2, 𝛼= 0.5. 
+15.5. 
+ 
+α is constant during the experiment, while the second is differential equation for the first-
+order reaction and indicates that parameter 𝑓34 tends to 𝑓34
+𝑒𝑞 exponentially. Simultaneously, 
+𝑓32 and 𝑓36 are exponentially decreasing to 𝑓32
+𝑒𝑞 and 𝑓36
+𝑒𝑞. 
+For 𝑓36 = 𝑓32 = 0.25; 𝑓34 = 0.5 graph is the following: 
+ 
+
+===== [P45/114] =====
+For 𝑓36
+𝑒𝑞= 𝑓34
+𝑒𝑞= 𝑓32
+𝑒𝑞=
+1
+3 the schematic graph will be the following: 
+ 
+15.6. 
+ 
+For the isotopologues containing exclusively one type of isotope in composition (16O3 and 18O3) the 
+only distribution of atoms in the structure exists, therefore the number of isotopomers is equal to one. 
+For the isotopologues containing two isotopes of one sort and one isotope of another sort (18O16O2 and 
+16O18O2) the “lonely” isotope can occupy position either in the center or on the edge. Therefore, for 
+such isotopologues the number of possible isotopomers is equal to two. 
+16O3 -1, 18O16O2-2, 16O18O2-2, 18O3-1 
+isotopologue 
+number of isotopomers 
+1 
+2 
+3 
+16O3 
+x 
+ 
+ 
+18O16O2 
+ 
+x 
+ 
+16O18O2 
+ 
+x 
+ 
+18O3 
+x 
+ 
+ 
+ 
+15.7. 
+ 
+for 16O3 𝑛= 3; 𝑚= 0; 𝑊(
+O3
+16
+) = 𝐶0
+3 =
+3!
+0!(3−0)! = 1 
+for 18O16O2 𝑛= 3; 𝑚= 1; 𝑊(
+O
+O
+16
+2
+18
+) = 𝐶1
+3 =
+3!
+1!(3−1)! = 3 
+for 16O18O2 𝑛= 3; 𝑚= 2; 𝑊(
+O
+O
+18
+2
+16
+) = 𝐶2
+3 =
+3!
+2!(3−2)! = 3 
+for 18O3 𝑛= 3; 𝑚= 3; 𝑊(
+O3
+18
+) = 𝐶3
+3 =
+3!
+3!(3−3)! = 1 
+15.8. 
+ 
+𝛥𝑟𝑆0 = 𝑘𝑏∙𝑙𝑛3 + 𝑘𝑏∙𝑙𝑛3 −𝑘𝑏∙𝑙𝑛1 −𝑘𝑏∙𝑙𝑛1 = 2.97 ∙10−23 𝐽∙𝐾−1 (17.9 𝐽∙𝑚𝑜𝑙−1 ∙𝐾−1) 
+𝛥𝑟𝐺298
+0
+= 𝛥𝑟𝐻298
+0
+−298 ∗𝛥𝑟𝑆298
+0
+= −298 𝐾∙17.9 𝐽∙𝑚𝑜𝑙−1 ∙𝐾−1 = −5.33 𝑘𝐽∙𝑚𝑜𝑙−1 
+𝐾= 𝑒
+−𝛥𝑟𝐺298
+0
+𝑅𝑇
+= 𝑒
+−𝛥𝑟𝐻298
+0
+𝑅𝑇
+· 𝑒
+𝛥𝑟𝑆298
+0
+𝑅
+= 𝑒0 · 𝑒2𝑙𝑛3 = 9 
+ 
+For calculation where W=1 for 16O3 and 18O3 and W=4 for other isotopologues 
+𝛥𝑟𝑆0 = 𝑘𝑏∙𝑙𝑛4 + 𝑘𝑏∙𝑙𝑛4 −𝑘𝑏∙𝑙𝑛1 −𝑘𝑏∙𝑙𝑛1 = 3.74 ∙10−23 𝐽∙𝐾−1 (22.6 𝐽∙𝑚𝑜𝑙−1 ∙𝐾−1) 
+𝛥𝑟𝐺298
+0
+= 𝛥𝑟𝐻298
+0
+−298 ∗𝛥𝑟𝑆298
+0
+= −298 𝐾∙17.9 𝐽∙𝑚𝑜𝑙−1 ∙𝐾−1 = −6.86 𝑘𝐽∙𝑚𝑜𝑙−1 
+𝐾= 𝑒
+−𝛥𝑟𝐺298
+0
+𝑅𝑇
+= 𝑒
+−𝛥𝑟𝐻298
+0
+𝑅𝑇
+· 𝑒
+𝛥𝑟𝑆298
+0
+𝑅
+= 𝑒0 · 𝑒2𝑙𝑛4 = 16 
+ 
+
+===== [P46/114] =====
+Diffusion of Oxygen Isotopes 
+16.1. 
+ 
+Before reaction: n18O2= 
+𝑝 𝑉
+𝑅 𝑇= 
+0.52856∗105 𝑃𝑎 ∗0.00150 𝑚³
+8.3146
+𝐽
+𝑚𝑜𝑙 𝐾∗298.0 𝐾
+= 0.03200 𝑚𝑜𝑙; → 0.06400 mol 18O present 
+nSmCoO3 = m / M = 0.4860 g / 257.29 g/mol = 0.001889 mol -> 0.005667 mol Oxygen atoms present 
+After reaction: n18O2= 
+𝑝 𝑉
+𝑅 𝑇= 
+0.5127∗105 𝑃𝑎 ∗0.00150 𝑚³
+8.3146
+𝐽
+𝑚𝑜𝑙 𝐾∗298.0 𝐾
+= 0.03104 𝑚𝑜𝑙;   
+n16O2= 
+𝑝 𝑉
+𝑅 𝑇= 
+0.002640∗105 𝑃𝑎 ∗0.00150 𝑚³
+8.3146
+𝐽
+𝑚𝑜𝑙 𝐾∗298.0 𝐾
+= 0.0001598 𝑚𝑜𝑙; n18O16O= 
+𝑚
+𝑀= 
+0.02721 𝑔
+34 𝑔
+𝑚𝑜𝑙
+= 0.0008003 𝑚𝑜𝑙; 
+Number of exchanged oxygen atoms = 0.06400 – 2 * 0.03104 – 0.00080 = 0.00112 mol 
+Stoichiometric formula: 0.00112 mol / 0.001889 mol = 0.593 → SmCo16O2.40718O0.593 
+x = 2.407, y = 0.593 
+16.2. 
+ 
+Diffusion coefficient is proportional to 
+1
+√𝑀, therefore heavier isotopologues have lower diffusion 
+coefficients. 
+✓ 𝐷(16O2) > 𝐷(16O18O) > 𝐷(18O2). 
+ 𝐷(18O2) > 𝐷(16O18O) > 𝐷(16O2). 
+ 𝐷(16O2) = 𝐷(16O18O) = 𝐷(18O2). 
+16.3. 
+ 
+𝑡= 𝐿2
+𝐷=
+(√3𝑉
+4𝜋
+3
+)2
+𝐴∙1
+√𝑀∙ 𝑇
+3
+2
+𝑝
+=
+(√3 ∙1.5 ∙10−3
+4𝜋
+3
+)2 𝑚2
+2.23 · 10−3 1
+√36 ∙ 298
+3
+2
+52856  𝑚2 ∙𝑠−1
+= 1.96 ∙103 𝑠 
+16.4. 
+ 
+Wavenumber 𝜈̃ =
+𝜈
+𝑐= 
+𝜔
+2 𝜋 𝑐, where c is the speed of light and ν the vibrational frequency in Hz 
+𝜈̃ = 
+1
+2 𝜋 𝑐 √
+𝑘
+µ → with k being equal for vibrations of both 16O2 and 18O2 and π and c being constants, one 
+obtains: 
+𝜈̃18𝑂2 = 𝜈̃16𝑂2 * √
+µ16𝑂2
+µ18𝑂2 = 𝜈̃16𝑂2 * 0.9428 
+2237 cm-1 -> 2109 cm-1 
+16.5. 
+ 
+0.005667 mol O atoms = N (see exercise a). NV = N * exp (−
+𝑄𝑉
+𝑅 𝑇) = 3.308 ∗104 𝑣𝑎𝑐𝑎𝑛𝑐𝑖𝑒𝑠 
+16.6. 
+ 
+
+===== [P47/114] =====
+First row to second, Nv / N increases by a factor of 1.799 and D by 1.83; first row to third – NV / N 
+increases by factor 7.398, D by 7.34; first row to fourth - NV / N increases by factor 11.92, D by 11.4 → 
+linear increase  
+ 
+Diffusion coefficient: 𝐷= 3 ∙107 ∗(
+𝑁𝑉
+𝑁)
+1
+ 
+16.7. 
+ 
+ 
+A linear regression of ln(D) with 1 / T (in Kelvin) gave -16510.7 as a slope. EA = - slope * R = 137 kJ / mol. 
+y = 3.0014x
+R² = 0.9996
+0
+10
+20
+30
+40
+50
+0
+5
+10
+15
+Diffusion coefficient, 10-10 cm2s-1
+Fraction of oxygen vacancies Nv/N, 10-17
+y = -16.51x - 0.18
+R² = 0.99
+-18.5
+-18
+-17.5
+-17
+-16.5
+-16
+-15.5
+-15
+-14.5
+-14
+0.8
+0.9
+1
+1.1
+1.2
+Ln(D)
+1000/T. K-1
+
+===== [P48/114] =====
+Solution – A Cheaper Storage Battery 
+17.1 
+Total reaction equation:  
+2𝑀𝑔+ 𝑀𝑜6𝑆8 ↔𝑀𝑔2𝑀𝑜6𝑆8 
+The standard electromotive force (voltage) of the battery: 
+𝐸𝑐𝑒𝑙𝑙
+0
+= 𝐸𝑐𝑎𝑡ℎ𝑜𝑑𝑒
+0
+-𝐸𝑎𝑛𝑜𝑑𝑒
+0
+= −1.3 𝑉−(−2.4 𝑉) = 1.1 𝑉 
+The standard Gibbs energy of the reaction: 
+∆𝐺0 = −𝑛𝐹𝐸𝑐𝑒𝑙𝑙
+0
+= −4 × 96485 𝐶 𝑚𝑜𝑙−1 × 1.1 𝑉= − 424 𝑘𝐽 𝑚𝑜𝑙−1 
+ 
+17.2 
+To answer the second part of the question, one should calculate the specific energy density 
+of the described Mg-ion battery (in Wh kg-1). 
+Let's assume that the battery is composed of 1 mol of Mo6S8 and 2 mol of Mg, which can 
+deliver 4 mol of electrons (4 mol of electrons moves from Magnesium anode to Mo6S8 
+cathode). Therefore, the charge (in Ah), which can be delivered by this battery can be 
+calculated as follows (considering that 1 𝐴ℎ= 3600 𝐶): 
+96485 𝐶 𝑚𝑜𝑙−1 ×4 𝑚𝑜𝑙×1 𝐴ℎ
+3600 𝐶
+= 107.2 Ah 
+Taking into account that the sum of masses of the Mg foil and Mo6S8 takes 50% of the total 
+mass of the battery, one can calculate the mass of this battery: 
+𝑀(𝑀𝑔)𝑔 𝑚𝑜𝑙−1 ×2 𝑚𝑜𝑙+𝑀(𝑀𝑜6𝑆8) 𝑔 𝑚𝑜𝑙−1×1 𝑚𝑜𝑙
+0.5
+=
+24.3 𝑔 𝑚𝑜𝑙−1 ×2 𝑚𝑜𝑙+832.1 𝑔 𝑚𝑜𝑙−1×1 𝑚𝑜𝑙
+0.5
+= 1761.44 g 
+= 1.76144 kg 
+Thus, the specific capacity of the discussed Mg-ion battery is 
+107.2 𝐴ℎ ×1 𝑘𝑔
+1.76144 𝑘𝑔=60.86 Ah kg-1 and 
+its specific energy density is 60.86 Ah kg-1 × 1.1 V = 66.95 Wh kg-1 
+Considering that energy density of Tesla powerwall Li-ion battery is 200 Wh kg-1, the Mg-ion 
+battery (which can store the same amount of energy) will be 
+200 𝑊ℎ 𝑘𝑔−1
+60.86 𝑊ℎ 𝑘𝑔−1 = 
+3 times heavier.  
+ 
+17.3 
+                           𝑚(𝑀𝑔 𝑓𝑜𝑖𝑙  𝑢𝑠𝑒𝑑 𝑑𝑢𝑟𝑖𝑛𝑔 𝑑𝑖𝑠𝑐ℎ𝑎𝑟𝑔𝑒)
+=
+𝑚(𝑀𝑜6𝑆8) 𝑔
+𝑀(𝑀𝑜6𝑆8) 𝑔 𝑚𝑜𝑙−1 × 𝑀(𝑀𝑔)𝑔 𝑚𝑜𝑙−1
+× 𝑛 𝑚𝑜𝑙(𝑚𝑜𝑙𝑒𝑠 𝑜𝑓 𝑀𝑔 𝑝𝑒𝑟 1𝑚𝑜𝑙 𝑜𝑓 𝑀𝑜6𝑆8)
+=
+2.5 𝑔
+832.12 𝑔 𝑚𝑜𝑙−1 × 24.3 𝑔 𝑚𝑜𝑙−1 × 2 = 0.146 𝑔 
+𝑉(𝑀𝑔 𝑓𝑜𝑖𝑙  𝑢𝑠𝑒𝑑 𝑑𝑢𝑟𝑖𝑛𝑔 𝑑𝑖𝑠𝑐ℎ𝑎𝑟𝑔𝑒) =
+0.146 𝑔
+1.738 𝑔 𝑐𝑚−3 = 0.084 𝑐𝑚3  
+𝑇ℎ𝑖𝑐𝑘𝑛𝑒𝑠𝑠 (𝑀𝑔 𝑓𝑜𝑖𝑙  𝑢𝑠𝑒𝑑 𝑑𝑢𝑟𝑖𝑛𝑔 𝑑𝑖𝑠𝑐ℎ𝑎𝑟𝑔𝑒 𝑎𝑠𝑠𝑢𝑚𝑖𝑛𝑔 𝑡ℎ𝑎𝑡 𝑠𝑢𝑟𝑓𝑎𝑐𝑒 𝑎𝑟𝑒𝑎 𝑜𝑓 𝑓𝑜𝑖𝑙 𝑖𝑠 100 𝑐𝑚2)
+= 0.084  𝑐𝑚3
+100 𝑐𝑚2 = 0.00084 𝑐𝑚= 8.4 µ𝑚 
+Therefore, the thickness of the Mg foil, left after complete discharge of Mg-ion battery is 10 
+µm – 8.4 µm = 1.6 µm 
+ 
+ 
+ 
+
+===== [P49/114] =====
+17.4 
+Gravimetric specific capacity (in mAh g-1) of Mo6S8 
+Considering that 1 mol of Mo6S8 can accept 4 mol of electrons, the electric charge, which can 
+be accepted by 1 mol of Mo6S8 equals 4 × 𝐹= 4 𝑚𝑜𝑙× 96485 𝐶 𝑚𝑜𝑙−1 = 385940 𝐶 
+1 𝐴ℎ= 3600 𝐶, thus the electric charge in Ah equals 
+1 𝐴ℎ×385940 𝐶
+3600 𝐶
+= 107.2 𝐴ℎ 
+Since M(Mo6S8) = 832.12 𝑔 𝑚𝑜𝑙−1 , gravimetric specific capacity (in mAh g-1) of Mo6S8 can be 
+calculated as follows:  
+107.2 𝐴ℎ 𝑚𝑜𝑙−1
+832.12   𝑔 𝑚𝑜𝑙−1 = 0.129  𝐴ℎ 𝑔−1 = 129  𝑚𝐴ℎ 𝑔−1 
+Gravimetric specific capacity (in mAh g-1) of Mg 
+Considering that 1 mol of Mg can release 2 mol of electrons, the electric charge, which can be 
+released by 1 mol of Mg equals 2 × 𝐹= 2 𝑚𝑜𝑙× 96485 𝐶 𝑚𝑜𝑙−1 = 192970 𝐶 
+1 𝐴ℎ= 3600 𝐶, thus, the electric charge in Ah equals 
+1 𝐴ℎ×385940 𝐶
+3600 𝐶
+= 53.6 𝐴ℎ 
+Since M(Mg) = 24.3 𝑔 𝑚𝑜𝑙−1 , gravimetric specific capacity (in mAh g-1) of Mg can be calculated 
+as follows:  
+53.6 𝐴ℎ 𝑚𝑜𝑙−1
+24.3   𝑔 𝑚𝑜𝑙−1 = 2.206  𝐴ℎ 𝑔−1 = 2206  𝑚𝐴ℎ 𝑔−1 
+ 
+17.5 
+Solution 1: 
+Mg-ion battery has a total capacity of 500 mAh. This means that during discharge of this 
+battery, 500 mAh of charge of electrons moves from Magnesium anode to Mo6S8 cathode. 
+Considering that 1 𝐴ℎ= 3600 𝐶, one can calculate moles of electrons, which moves from 
+anode to cathode: 
+3600 𝐶× 0.5 𝐴ℎ
+1 𝐴ℎ× 𝐹
+=
+3600 𝐶× 0.5 𝐴ℎ
+1 𝐴ℎ× 96485 𝐶 𝑚𝑜𝑙−1 = 0.0187 𝑚𝑜𝑙 
+Taking into account that 1 mol of Mg releases 2 moles of electrons and 1 mol of Mo6S8 accepts 
+4 moles of electrons, masses of Mg and Mo6S8 can be calculated as follows: 
+m(Mg) = 
+0.0187 𝑚𝑜𝑙
+2
+ × M(Mg) 𝑔 𝑚𝑜𝑙−1 = 
+0.0187 𝑚𝑜𝑙
+2
+ × 24.3  𝑔 𝑚𝑜𝑙−1 = 0.227 𝑔  
+m(Mo6S8) = 
+0.0187 𝑚𝑜𝑙
+4
+ × M(Mo6S8) 𝑔 𝑚𝑜𝑙−1 = 
+0.0187 𝑚𝑜𝑙
+4
+ × 832.12  𝑔 𝑚𝑜𝑙−1 = 3.9 𝑔  
+Since the battery was assembled with 10 wt% of excess of Mg, thus, the mass of Mg used in 
+the battery is 0.227+0.227*0.1=0.25 g 
+Total mass of the Mo6S8 and Mg is 3.9 g + 0.25 g = 4.15 g 
+Total mass of the battery = 4.15/0.5 = 8.3 g 
+ 
+Solution 2 (using previously calculated specific capacities of Mg and Mo6S8): 
+m(Mo6S8) = 
+𝐶𝑎𝑝𝑎𝑐𝑖𝑡𝑦 𝑜𝑓 𝑏𝑎𝑡𝑡𝑒𝑟𝑦 𝑚𝐴ℎ
+𝑠𝑝𝑒𝑐𝑖𝑓𝑖𝑐 𝑐𝑎𝑝𝑎𝑐𝑖𝑡𝑦 𝑜𝑓 𝑀𝑜6𝑆8 𝑚𝐴ℎ 𝑔−1 = 
+500 𝑚𝐴ℎ
+129 𝑚𝐴ℎ 𝑔−1 = 3.9 𝑔 
+To 
+charge-balance 
+the 
+cathode 
+half-reaction, 
+one 
+should 
+take 
+m(Mg) 
+= 
+𝐶𝑎𝑝𝑎𝑐𝑖𝑡𝑦 𝑜𝑓 𝑏𝑎𝑡𝑡𝑒𝑟𝑦 𝑚𝐴ℎ
+𝑠𝑝𝑒𝑐𝑖𝑓𝑖𝑐 𝑐𝑎𝑝𝑎𝑐𝑖𝑡𝑦 𝑜𝑓 𝑀𝑔= 
+500 𝑚𝐴ℎ
+2206 𝑚𝐴ℎ 𝑔−1 = 0.227 𝑔 
+Since the battery was assembled with 10 wt% of excess of Mg, thus, the mass of Mg used in 
+the battery is 0.227+0.227*0.1=0.25 g 
+Total mass of the Mo6S8 and Mg is 3.9 g + 0.25 g = 4.15 g 
+Total mass of the battery = 4.15/0.5 = 8.3 g 
+ 
+17.6 
+The analyzed Mg-ion battery has a total capacity of 500 mAh. This means that during discharge 
+of this battery, 500 mAh of charge of electrons moves from Mg3Bi2 anode to Mo6S8 cathode. 
+
+===== [P50/114] =====
+Considering that 1 𝐴ℎ= 3600 𝐶, one can calculate moles of electrons, which moves from 
+anode to cathode: 
+3600 𝐶× 0.5 𝐴ℎ
+1 𝐴ℎ× 𝐹
+=
+3600 𝐶× 0.5 𝐴ℎ
+1 𝐴ℎ× 96485 𝐶 𝑚𝑜𝑙−1 = 0.0187 𝑚𝑜𝑙 
+Taking into account that 1 mol of Mg3Bi2 releases 6 moles of electrons and 1 mol of Mo6S8 
+accepts 4 moles of electrons, masses of Mg3Bi2 and Mo6S8 can be calculated as follows: 
+m(Mg) = 
+0.0187 𝑚𝑜𝑙
+6
+ × M(Mg3Bi2) 𝑔 𝑚𝑜𝑙−1 = 
+0.0187 𝑚𝑜𝑙
+2
+ × 490.88  𝑔 𝑚𝑜𝑙−1 = 1.53 𝑔  
+m(Mo6S8) = 
+0.0187 𝑚𝑜𝑙
+4
+ × M(Mo6S8) 𝑔 𝑚𝑜𝑙−1 = 
+0.0187 𝑚𝑜𝑙
+4
+ × 832.12  𝑔 𝑚𝑜𝑙−1 = 3.9 𝑔  
+Total mass of the Mo6S8 and Mg3Bi2 is 3.9 g + 1.53 g = 5.43 g 
+Total mass of the battery = 5.43 /0.5 = 10.9 g 
+Mass increase = 10.9 g - 8.3 g = 2.6 g 
+ 
+ 
+ 
+ 
+
+===== [P51/114] =====
+Magnets Going Nano 
+ 
+18.1. 
+ 
+2 C24H45FeO6 + 64.5 O2 →48 CO2 + 45 H2O + 2 Fe 
+(1) 
+C4H8O + 5.5 O2 →4 CO2 + 4 H2O 
+(2) 
+18.2. 
+We first calculate the molecular weights and the amounts of both compounds fed into 
+the flame: 
+𝑀Fe(2−EHA)3 = 24 ∗𝑀C + 45 ∗𝑀H + 𝑀Fe + 6 ∗𝑀O
+= 24 ∗12.01 g
+mol + 45 ∗1.008 g
+mol + 55.85 g
+mol + 6 ∗16.00 g
+mol
+= 485.45 g
+mol 
+𝑀THF = 4 ∗𝑀C + 8 ∗𝑀H + 𝑀O = 4 ∗12.01 g
+mol + 8 ∗1.008 g
+mol + 16.00 g
+mol = 72.10 g
+mol 
+𝑛̇Fe(2−EHA)3 =
+𝑚̇Fe(2−EHA)3
+𝑀Fe(2−EHA)3
+=
+2.7 g/min
+485.45 g/mol = 5.56 ∗10−3 mol/min 
+𝑛̇THF = 𝑚̇THF
+𝑀THF
+=
+1.8 g/min
+72.10 g/mol = 25.0 ∗10−3 mol/min 
+The stoichiometric amount of O2 based on feeds and reaction equations in task 1 are: 
+𝑛̇O2,(1) =
+𝜈O2,(1)
+𝜈Fe(2−EHA)3,(1)
+∗𝑛̇Fe(2−EHA)3 = 64.5
+2
+∗5.56 ∗10−3 mol/min = 0.179 mol/min 
+𝑛̇O2,(2) = 𝜈O2,(2)
+𝜈THF,(2)
+∗𝑛̇𝑇𝐻𝐹= 5.5
+1 ∗25.0 ∗10−3 mol/min = 0.138 mol/min 
+𝑛̇O2 = 𝑛̇O2,(1) + 𝑛̇O2,(2) = 0.317 mol/min 
+Using the hint, the same total is found: 
+𝑛̇O2,(1) =
+𝜈O2,(1)
+𝜈Fe(2−EHA)3,(1)
+∗𝑛̇Fe(2−EHA)3 = 30 ∗5.56 ∗10−3 mol/min = 0.167 mol/min 
+𝑛̇O2,(2) = 𝜈O2,(2)
+𝜈THF,(2)
+∗𝑛̇THF = 6 ∗25.0 ∗10−3 mol/min = 0.150 mol/min 
+𝑛̇O2 = 𝑛̇O2,(1) + 𝑛̇O2,(2) = 0.317 mol/min 
+The required volume feed of oxygen can then be calculated from the ideal gas law: 
+𝑉̇O2 = 𝑛̇O2 ∗𝑅∗𝑇
+𝑝
+= 0.317 mol/min ∗8.3145 J/mol/K ∗298 K
+105 Pa
+= 7.85 ∗10−3 m3
+min = 7.85 L
+min 
+The same result can be obtained by performing the calculation for a fixed time interval, e.g. 
+1 min. 
+
+===== [P52/114] =====
+ 
+ 
+
+===== [P53/114] =====
+18.3. 
+To formulate the solution, four variables 𝛼= 1, 𝛽= 0.07, 𝛾= 3.87, and 𝛿= 0.24 are 
+introduced: 
+𝛼 C4H8OFe𝛽+ 𝛾 O2 →𝑎 CO2 + 𝑏 CO + 𝑐 H2O + 𝑑 FeC𝛿 
+This defines the following systems of equations based on the atom balance and the hint: 
+4 ∗𝛼= 𝑎+ 𝑏+ 𝑑∗𝛿 
+C balance 
+8 ∗𝛼= 2 ∗𝑐 
+H balance 
+𝛼+ 2 ∗𝛾= 2 ∗𝑎+ 𝑏+ 𝑐 
+O balance 
+𝛼∗𝛽= 𝑑 
+Fe balance 
+The system of equations can unambiguously be solved: 
+𝑐=
+8
+2 ∗𝛼=
+8
+2 ∗1 = 4 
+By H balance 
+𝑑= 𝛼∗𝛽= 1 ∗0.07 = 0.07 
+By Fe balance 
+𝑎= −3 ∗𝛼+ 2 ∗𝛾−𝑐+ 𝑑∗𝛿 
+ 
+    = −3 ∗1 + 2 ∗3.87 −4 + 0.07 ∗0.24 = 0.757 
+By subtracting C balance from O balance 
+𝑏= 4 ∗𝛼−𝑎−𝑑∗𝛿= 4 ∗1 −0.757 −0.07 ∗0.24 = 3.23 
+By C balance 
+The CO2 to CO ratio is then calculated as: 
+𝑎/𝑏= 0.757/3.23 = 0.234 
+which corresponds to CO2 ∶CO = 19 ∶81. 
+The same result may be obtained by omitting the particles since their contribution to the C 
+balance (0.07 ∗0.24 = 0.02) is negligible. 
+ 
+18.4. 
+The stoichiometric of the particles produced in task 3 is FeC0.24. Its carbon mass fraction 
+is calculated as: 
+𝑤𝑡%C =
+0.24 ∗𝑀𝑊C
+𝑀𝑊Fe + 0.24 ∗𝑀𝑊C
+=
+0.24 ∗12.01 g
+mol
+55.85 g
+mol + 0.24 ∗12.01 g
+mol
+= 4.90% 
+Therefore, the correct answer is: “The particles are comprised of γ-iron and iron carbide.” 
+ 
+ 
+
+===== [P54/114] =====
+18.5. 
+Based on the information provided for task 4, 𝑤𝑡%𝐶,𝑎𝑣𝑔= 9.4 % corresponds to 
+carbon-coated iron carbide particles. The core volume is calculated as: 
+𝑉𝑐𝑜𝑟𝑒=
+4
+3 ∙𝜋∙𝑟𝑐𝑜𝑟𝑒
+3
+=
+4
+3 ∙𝜋∙(30.0 nm)3 = 113100 nm3 
+ 
+The average carbon mass fraction of the whole particles can be expressed as: 
+ 
+𝑤𝑡%𝐶,𝑎𝑣𝑔=
+𝑤𝑡%𝐶,𝑐𝑜𝑟𝑒∙𝜌𝑐𝑜𝑟𝑒∙𝑉𝑐𝑜𝑟𝑒+𝑤𝑡%𝐶,𝑠ℎ𝑒𝑙𝑙∙𝜌𝑠ℎ𝑒𝑙𝑙∙𝑉𝑠ℎ𝑒𝑙𝑙
+𝜌𝑐𝑜𝑟𝑒∙𝑉𝑐𝑜𝑟𝑒+𝜌𝑠ℎ𝑒𝑙𝑙∙𝑉𝑠ℎ𝑒𝑙𝑙
+ 
+ 
+Solving for 𝑉𝑠ℎ𝑒𝑙𝑙 gives: 
+𝑉𝑠ℎ𝑒𝑙𝑙=
+𝜌𝑐𝑜𝑟𝑒
+𝜌𝑠ℎ𝑒𝑙𝑙∙
+𝑤𝑡%𝐶,𝑎𝑣𝑔−𝑤𝑡%𝐶,𝑐𝑜𝑟𝑒
+𝑤𝑡%𝐶,𝑠ℎ𝑒𝑙𝑙−𝑤𝑡%𝐶,𝑎𝑣𝑔∙𝑉𝑐𝑜𝑟𝑒=
+7.69 𝑔
+𝑐𝑚3
+2.26 𝑔
+𝑐𝑚3 ∙
+0.094−0.067
+1.000−0.094 ∙113100 nm3 = 11500 nm3 
+ 
+The total volume of a particle is then: 
+𝑉𝑝𝑎𝑟𝑡𝑖𝑐𝑙𝑒= 𝑉𝑐𝑜𝑟𝑒+ 𝑉𝑠ℎ𝑒𝑙𝑙= 113100 nm3 + 11500 nm3 = 124600 nm3 
+18.6. 
+The carbon shell thickness can be obtained by subtracting the core radius from the 
+radius of the total particle: 
+𝑟𝑡𝑜𝑡𝑎𝑙= √
+𝑉𝑝𝑎𝑟𝑡𝑖𝑐𝑙𝑒
+4
+3∙𝜋
+3
+= √
+124600 nm3
+4
+3∙𝜋
+3
+= 31.0 nm 
+ 
+𝑑𝑠ℎ𝑒𝑙𝑙= 𝑟𝑡𝑜𝑡𝑎𝑙−𝑟𝑐𝑜𝑟𝑒= 31.0 nm −30.0 nm = 1.0 nm 
+ 
+Using the hint, 𝑟𝑡𝑜𝑡𝑎𝑙= 32.0 nm and 𝑑𝑠ℎ𝑒𝑙𝑙= 2.0 nm is obtained. 
+18.7. 
+The number of graphene layers is obtained as: 
+𝑛𝑙𝑎𝑦𝑒𝑟=
+𝑑𝑠ℎ𝑒𝑙𝑙
+𝑑𝑔𝑟𝑎𝑝ℎ𝑖𝑡𝑒
+=
+1.0 nm
+0.335 nm = 3.0 
+Using the hint on either task 6 or 7, 𝑛𝑙𝑎𝑦𝑒𝑟= 6.0 is obtained. 
+18.8. 
+R
+-NH2 + ClOC(CH2)16CH3 → R-NHOC(CH2)16CH3 + HCl 
+ 
+ 
+
+===== [P55/114] =====
+18.9. 
+The loading of H and N before and after the reaction can be calculated as: 
+𝑞𝑁𝐻2,𝑏𝑒𝑓𝑜𝑟𝑒=
+𝑤𝑡%𝑁,𝑏𝑒𝑓𝑜𝑟𝑒
+𝑀𝑊𝑁
+=
+1.6 mg
+g
+14.01 g
+mol
+= 0.11 
+mmol
+g 
+ 
+𝑞𝐻,𝑏𝑒𝑓𝑜𝑟𝑒=
+𝑤𝑡%𝐻,𝑏𝑒𝑓𝑜𝑟𝑒
+𝑀𝑊𝐻
+=
+0.2 mg
+g
+1.01  g
+mol
+= 0.20 
+mmol
+g 
+ 
+𝑞𝐻,𝑎𝑓𝑡𝑒𝑟=
+𝑤𝑡%𝐻,𝑏𝑒𝑓𝑜𝑟𝑒
+𝑀𝑊𝐻
+=
+3.1 mg
+g
+1.01 g
+mol
+= 3.07 
+mmol
+g 
+ 
+Using the reaction equation found in task 8, the yield can be calculated based on the increase in 
+the loading of H due to bound stearyl amide: 
+𝑦𝑖𝑒𝑙𝑑= 𝑞𝑎𝑚𝑖𝑑𝑒,𝑎𝑓𝑡𝑒𝑟
+𝑞𝑁𝐻2,𝑏𝑒𝑓𝑜𝑟𝑒
+= (𝑞𝐻,𝑎𝑓𝑡𝑒𝑟−𝑞𝐻,𝑏𝑒𝑓𝑜𝑟𝑒)/34
+𝑞𝑁𝐻2,𝑏𝑒𝑓𝑜𝑟𝑒
+ 
+=
+(3.07 mmol
+g
+−0.20 mmol
+g
+)/34
+0.11 mmol
+g
+= 77 % 
+18.10. 
+The specific surface area of the particles prior to functionalization is: 
+𝑆𝑆𝐴= 𝐴𝑝𝑎𝑟𝑡𝑖𝑐𝑙𝑒
+𝑚𝑝𝑎𝑟𝑡𝑖𝑐𝑙𝑒
+=
+4 ∙𝜋∙𝑟𝑡𝑜𝑡𝑎𝑙
+2
+𝜌𝑐𝑜𝑟𝑒∙𝑉𝑐𝑜𝑟𝑒+ 𝜌𝑠ℎ𝑒𝑙𝑙∙𝑉𝑠ℎ𝑒𝑙𝑙
+=
+4 ∙π ∙(31.0 nm)2
+7.69 g
+cm3 ∙( 1 cm
+107 nm)
+3
+∙113100 nm3 + 2.26 g
+cm3 ∙( 1 cm
+107 nm)
+3
+∙11500 nm3
+= 1.35 ∙1019 nm2/g 
+Accordingly, the amine loading can be expressed as a coverage instead: 
+𝛼𝑁𝐻2 = 𝑞𝑁𝐻2,𝑏𝑒𝑓𝑜𝑟𝑒∙𝑁𝐴
+𝑆𝑆𝐴
+=
+0.11 ∙10−3 mol
+g ∙6.022 ∙1023 mol−1
+1.35 ∙1019 nm2
+g
+= 4.91 nm−2 
+
+===== [P56/114] =====
+Predicting Indices 
+ 
+19.1. 
+Starting from 𝑡6 = 100 s, all retention times can be calculated by iterative multiplication 
+with factor 𝑓= 1.6: 
+𝑡7 = 1.6 ∗𝑡6 = 1.6 ∗100 s = 160 s 
+𝑡8 = 1.6 ∗𝑡7 = 1.6 ∗160 s = 256 s 
+𝑡9 = 1.6 ∗𝑡8 = 1.6 ∗256 s = 410 s 
+𝑡10 = 1.6 ∗𝑡9 = 1.6 ∗410 s = 655 s 
+Given the multiplicative nature, the formula log(𝑡𝑛) = 𝑎∗𝑛+ 𝑏 can be assumed. Using any two 
+data points, the following relationship can be found: 
+log(𝑡𝑛) = 0.204 ∗𝑛+ 0.775 
+19.2. 
+Subtracting two consecutive data points, the following formula can be found: 
+log(𝑡𝑛+1) = log(𝑡𝑛) + 0.204 
+19.3. 
+Based on the retention time, the leading and trailing n-alkanes are C7H16 and C8H18, 
+respectively. Using the formula, the retention index can be calculated: 
+𝑅𝐗= 100 ∗𝑛+ log (𝑡𝐗/𝑡7)
+log (𝑡8/𝑡7) = 100 ∗7 + log (200 s/160 s)
+log (256 s/160 s) = 747.5 
+19.4. 
+Using the formula, the retention time can be calculated: 
+𝑡′𝐗= 𝑡′8 −𝑡′7
+100
+∗(𝑅′𝐗−100 ∗𝑛) + 𝑡′7 = 200 s −180 s
+100
+∗(747.5 −100 ∗7) + 180 s = 189.5 s 
+Using the hint, 𝑡𝐗= 184.0 s is found instead. 
+19.5. 
+(C15H31CO2)3C3H5 + 3 C2H5OH → 3 C15H31CO2C2H5 + C3H8O3 
+19.6. 
+The linear series is 16.43, 17.38, 18.33, 19.28, and 20.23 min where the retention times 
+correspond to the formula: 𝑡′′𝑛+1 = 𝑡′′𝑛+ 0.95. They correspond to the n-alkanes with C18 to C22. 
+Thus, the retention indices of the three other peaks are: 
+18.13 min:  
+𝑅′′ = 1900 + 100 ∗(18.13 −17.33)/(18.33 −17.38) = 1979 
+19.75 min:  
+𝑅′′ = 2100 + 100 ∗(19.75 −19.28)/(20.23 −19.28) = 2149 
+19.99 min:  
+𝑅′′ = 2100 + 100 ∗(19.99 −19.28)/(20.23 −19.28) = 2175 
+The peaks at 18.13 min and at 19.99 min have retention indexes 1979 and 2175, which are 
+“exactly” 200 in difference: they belong to the same family of saturated ethyl n-carboxylates. Using 
+rule 2), they are ethyl palmitate (C15H31CO2C2H5) and ethyl stearate (C17H35CO2C2H5). 
+Based on rules 1) and 2), the peak at 19.75 min is neither an n-alkane nor a saturated ethyl n-
+carboxylate. As its retention index is 29 less than ethyl stearate, it corresponds to ethyl oleate 
+(CH3(CH2)7CH=CH(CH2)7CO2C2H5, exact location of double bond not important) based on rule 3). 
+
+===== [P57/114] =====
+Breaking Alkanes Apart 
+ 
+20.1. 
+As the three possible fragments are H•, CH3
+•, and C2H5
+•, four new molecules can be 
+produced by recombination in the ethane radiolysis. Ethane can also be reformed. 
+Fragments: 
+ 
+Products: 
+ 
+20.2. 
+As ethane contains 6 C–H bonds and 1 C–C bond, the probability of forming H• + C2H5
+• is 
+6/7 and the probability of forming 2 CH3
+• is 1/7. For a large number 𝑛 of molecules, the number of 
+radicals and their probability can be calculated: 
+Species 
+Number 
+Probability 
+H• 
+6𝑛/7 
+(6𝑛/7)/2𝑛= 3/7 
+CH3
+• 
+2𝑛/7 
+(2𝑛/7)/2𝑛= 1/7 
+C2H5
+• 
+6𝑛/7 
+(6𝑛/7)/2𝑛= 3/7 
+Total 
+14𝑛/7 = 2𝑛 
+1 
+ 
+20.3. 
+Using the provided formulae, the product distribution can be calculated by accounting for 
+all recombination possibilities: 
+Product 
+Recombination of 
+Probability 
+Using hint 
+H2 
+H• + H• 
+(3/7) ∗(3/7) = 9/49 
+(1/4) ∗(1/4) = 1/16 
+CH4 
+H• + CH3
+• 
+2 ∗(3/7) ∗(1/7) = 6/49 
+2 ∗(1/4) ∗(2/4) = 4/16 
+C2H6 
+H• + C2H5
+• 
+2 ∗(3/7) ∗(3/7) = 18/49 
+2 ∗(1/4) ∗(1/4) = 2/16 
+C2H6 
+CH3
+• + CH3
+• 
+(1/7) ∗(1/7) = 1/49 
+(2/4) ∗(2/4) = 4/16 
+C3H8 
+CH3
+• + C2H5
+• 
+2 ∗(1/7) ∗(3/7) = 6/49 
+2 ∗(2/4) ∗(1/4) = 4/16 
+C4H10 
+C2H5
+• + C2H5
+• 
+(3/7) ∗(3/7) = 9/49 
+(1/4) ∗(1/4) = 1/16 
+Total 
+ 
+1 
+1 
+ 
+Thus, the ratio of all formed products is obtained by adding the recombination pathways for 
+individual products and dividing by the lowest probability: 
+Product 
+Ratio 
+Using hint 
+H2 
+9 
+1 
+CH4 
+6 
+4 
+C2H6 
+19 
+6 
+C3H8 
+6 
+4 
+C4H10 
+9 
+1 
+
+===== [P58/114] =====
+20.4. 
+As the five possible fragments are H•, CH3
+•, C2H5
+•, 1-C3H7
+•, and 2-C3H7
+•, 10 new 
+molecules can be produced by recombination in the propane radiolysis. Propane can also be 
+reformed. 
+Fragments: 
+ 
+Products: 
+ 
+20.5. 
+It can be deduced that the least likely product must result from the symmetric 
+combination of one of the least likely radicals. This leaves only C2H6, C4H10, and (CH3)2CHCH(CH3)2 
+as candidates. Since C2H6 and C4H10 can also be obtained by other pathways, the most branched 
+product (CH3)2CHCH(CH3)2 is the least likely product. 
+It can be concluded that the reformation of propane gives the most likely product. The same 
+conclusions can be reached by explicit calculation (see below). 
+20.6. 
+As propane contains 6 Cprim–H bonds, 2 Csec–H bonds, and 2 C–C bonds, their ruptures 
+produced 20 fragments (assuming equal probability): 
+Rupture 
+Number of … radicals formed 
+H• 
+CH3
+• 
+C2H5
+• 
+1-C3H7
+• 
+2-C3H7
+• 
+6 Cprim–H 
+6 
+0 
+0 
+6 
+0 
+2 Csec–H 
+2 
+0 
+0 
+0 
+2 
+2 C–C 
+0 
+2 
+2 
+0 
+0 
+ 
+For a large number 𝑛 of molecules, the number of radicals and their probability can be calculated: 
+Species 
+Number 
+Probability 
+H• 
+8𝑛/10 
+(8𝑛/10)/2𝑛= 4/10 
+CH3
+• 
+2𝑛/10 
+(2𝑛/10)/2𝑛= 1/10 
+C2H5
+• 
+2𝑛/10 
+(2𝑛/10)/2𝑛= 1/10 
+1-C3H7
+• 
+6𝑛/10 
+(6𝑛/10)/2𝑛= 3/10 
+2-C3H7
+• 
+2𝑛/10 
+(2𝑛/10)/2𝑛= 1/10 
+
+===== [P59/114] =====
+Total 
+20𝑛/10 = 2𝑛 
+1 
+Similar to task 3, the product distribution can be calculated by accounting for all recombination 
+possibilities: 
+Product 
+Recombination of 
+Probability 
+H2 
+H• + H• 
+(4/10) ∗(4/10) = 16/100 
+CH4 
+H• + CH3
+• 
+2 ∗(4/10) ∗(1/10) = 8/100 
+C2H6 
+H• + C2H5
+• 
+2 ∗(4/10) ∗(1/10) = 8/100 
+C3H8 
+H• + 1-C3H7
+• 
+2 ∗(4/10) ∗(3/10) = 24/100 
+C3H8 
+H• + 2-C3H7
+• 
+2 ∗(4/10) ∗(1/10) = 8/100 
+C2H6 
+CH3
+• + CH3
+• 
+(1/10) ∗(1/10) = 1/100 
+C3H8 
+CH3
+• + C2H5
+• 
+2 ∗(1/10) ∗(1/10) = 2/100 
+C4H10 
+CH3
+• + 1-C3H7
+• 
+2 ∗(1/10) ∗(3/10) = 6/100 
+(CH3)2CHCH3 
+CH3
+• + 2-C3H7
+• 
+2 ∗(1/10) ∗(1/10) = 2/100 
+C4H10 
+C2H5
+• + C2H5
+• 
+(1/10) ∗(1/10) = 1/100 
+C5H12 
+C2H5
+• + 1-C3H7
+• 
+2 ∗(1/10) ∗(3/10) = 6/100 
+(CH3)2CHCH2CH3 
+C2H5
+• + 2-C3H7
+• 
+2 ∗(1/10) ∗(1/10) = 2/100 
+C6H14 
+1-C3H7
+• + 1-C3H7
+• 
+(3/10) ∗(3/10) = 9/100 
+(CH3)2CHCH2CH2CH3 
+1-C3H7
+• + 2-C3H7
+• 
+2 ∗(3/10) ∗(1/10) = 6/100 
+(CH3)2CHCH(CH3)2 
+2-C3H7
+• + 2-C3H7
+• 
+(1/10) ∗(1/10) = 1/100 
+Total 
+ 
+1 
+ 
+Product 
+Ratio 
+H2 
+16 
+CH4 
+8 
+C2H6 
+9 
+C3H8 
+34 
+C4H10 
+7 
+C5H12 
+6 
+C6H14 
+9 
+(CH3)2CHCH3 
+2 
+(CH3)2CHCH2CH3 
+2 
+(CH3)2CHCH2CH2CH3 
+6 
+(CH3)2CHCH(CH3)2 
+1 
+ 
+The formed n-alkanes are in the proportions: 
+CH4 : C2H6 : C3H8 : C4H10 : C5H12 : C6H14 = 8 : 9 : 34 : 7 : 6 : 9. 
+
+===== [P60/114] =====
+Solution: Quite Radical 
+21.1 
+a) 
+ 
+ 
+ 
+3 
+1 
+2 
+b) 
+ 
+ 
+ 
+3 
+2 
+1 
+ 
+21.2 
+a) 
+ 
+ 
+ 
+ 
+2 
+4 
+3 
+1 
+b) 
+ 
+ 
+ 
+ 
+2 
+4 
+1 
+3 
+ 
+ 
+21.3 
+The reactivity of tert., sec. and prim. H-atoms decreases in the order tert > sec > prim with the ratio 
+5:4:1. Thus by multiplying the reactivity with the number of H atoms of the four different types you 
+can calculate the product ratio. Thus: 1-chloro-2-methylbutane 27.3; 2-chloro-2-methylbutane 22.7 
+%; 2-chloro-3-methylbutane. 36.4%; and 1-chloro-3-methylbutane 13.6%. 
+ 
+ 
+ 
+ 
+ 
+
+===== [P61/114] =====
+21.4 
+1. step: radical forming 
+ 
+(CH3)3CO-OC(CH3)3     →    2 (CH3)3CO • 
+ 
+2. step: 
+ 
+(CH3)3CO •  +    (CH3)3CH   →    (CH3)3COH +  (CH3)3C • 
+ 
+3. step: propagation 
+ 
+ (CH3)3C •   + 
+CCl4        → 
+(CH3)3CCl  +   CCl3 • 
+ 
+ 
+ 
+CCl3 • 
++     (CH3)3CH    → 
+(CH3)3C •   +    Cl3CH 
+ 
+ 
+21.5 
+ 
+A 
+ 
+B 
+ 
+ 
+Starting molecule to A: radical hydrobromination  
+A to B: formation of alkyl zinc bromide (RZnBr), cross coupling (Negishi reaction) 
+B to final product: transition metal catalyzed C-O coupling (Ullmann type reaction), – HBr 
+ 
+ 
+ 
+21.6 
+ 
+D 
+ 
+Minor product 
+E 
+ 
+Major product 
+ 
+ 
+ 
+ 
+ 
+
+===== [P62/114] =====
+21.7 
+ 
+F 
+ 
+G 
+ 
+H 
+ 
+I 
+ 
+ 
+21.8 
+ 
+J 
+ 
+K 
+ 
+L 
+ 
+M 
+ 
+ 
+21.9  
+ 
+
+===== [P63/114] =====
+Solution - Enabling Electricity 
+ 
+22.1 
+ 
+A 
+ 
+ 
+22.2 
+𝑚𝑜𝑙𝑒𝑠 𝑜𝑓 𝑒−= 𝑥∗2 ∗100%
+29% = 0.0028 𝑚𝑜𝑙∗2 ∗100
+29 = 0.0193 𝑚𝑜𝑙 
+𝑄= 𝐹∗0.00193 𝑚𝑜𝑙= 96485.33 𝐶
+𝑚𝑜𝑙∗0.00193 𝑚𝑜𝑙= 1863.16 𝐶 
+ 
+22.3 
+ 
+B 
+ 
+cyclisation by anodic oxidation 
+ 
+ 
+22.4 
+ 
+C 
+ 
+ 
+ 
+22.5 
+ 
+D 
+ 
+ 
+ 
+ 
+
+===== [P64/114] =====
+22.6 
+E 
+ 
+F 
+ 
+G 
+ 
+H 
+ 
+I 
+ 
+ 
+Reaction from F to G is a Wittig type reaction (HWE-reaction) 
+To H: splitting of the amide bond by DIBAL-H 
+H to the given formula is a protective silylation of the enol  
+Final step: oxidative ring closure and radical capture by methanol 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== [P65/114] =====
+Solution – A Sweet Introduction to Peptides 
+ 
+23.1 
+ 
+ 
+23.2 
+ 
+Code for compound A using the three-letter amino acid notation: 
+☐ 
+Boc-Asp(tBu)-CO2H 
+☐ 
+Boc-Asp(tBu)-OH 
+☐ 
+Boc-Asp(tBu)-H 
+☐ 
+Cbz-Asp(Bn)-CO2H 
+☒ 
+Cbz-Asp(Bn)-OH 
+☐ 
+Cbz-Asp(Bn)-H 
+ 
+Reagent C: 
+☐ 
+1% CF3CO2H in CH2Cl2 
+☒ 
+H2 (g), Pd/C 
+☐ 
+4M aqueous HCl 
+H2N
+H
+N
+O
+O
+O
+O
+HO
+H-Phe-OCH3
+H2N
+O
+O
+B
+HN
+O
+O
+O
+O
+O
+H
+N
+O
+O
+
+===== [P66/114] =====
+☐ 
+LiOH in THF 
+☐ 
+20% piperidine in DMF 
+ 
+23.3 
+ 
+Initiator F: 
+☒ 
+azobis(isobutyronitrile) (AIBN) 
+☒ 
+benzoyl peroxide (BzO)2 
+☐ 
+tert-butyl peroxide (tBuO)2 
+☐ 
+N,N’-dicyclohexylcarbodiimide (DCC) 
+☐ 
+diisopropylethylamine (DIPEA) 
+Note: tert-butyl peroxide is not a suitable radical initiator for styrene polymerization as 
+oxygen-centered radicals are not prone to radical addition but rather hydrogen abstraction. 
+ 
+23.4 
+ 
+Reagent H: 
+☒ 
+CH3OCH2Cl, H2SO4 
+☐ 
+CH2Cl2, KOH 
+☐ 
+CHCl3, (tBuO)2 
+☐ 
+Cl2, hν 
+D (99%)
+E (1%)
+G (x%)
+Cl
+
+===== [P67/114] =====
+☒ 
+formaldehyde, HCl, ZnCl2 
+ 
+23.5 
+ 
+23.6 
+ 
+ 
+Note: The intermediate K is a mixed anhydride, an activated 
+derivative of the carboxylic acid which readily reacts with 
+another molecule of J. To prevent the dimerization, Fmoc-OSu 
+(NHS ester) is often preferred.  
+ 
+23.7 
+ 
+ 
+23.8  
+H2N
+OH
+O
+O
+O
+Fmoc-Glu(tBu)-OH
+N
+H
+OH
+O
+O
+O
+O
+O
+HO
+O
+H2N
+B O
+O
+F
+F
+I
+J
+O
+O
+N
+H
+N
+O
+L
+O
+O
+N
+H
+N
+O
+M
+N
+O
+H
+N
+O
+O
+O
+O
+N
+O
+O
+Fmoc-OSu
+
+===== [P68/114] =====
+Proline 
+
+===== [P69/114] =====
+Solution - Switzerland – the country of cheese 
+ 
+24.1 
+ 
+ 
+ 
+ 
+
+===== [P70/114] =====
+24.2 
+ 
+Reagent A: 
+☐ 
+AgOH, Br2 
+☐ 
+Br2, hn 
+☒ 
+CBr4, PPh3 
+☐ 
+KBr, acetone 
+☐ 
+LiBr, H3PO2 
+ 
+24.3 
+☒ 
+Catalyst – iodide is both a better nucleophile than the carboxylate and a better leaving 
+group than the bromide. 
+☐ 
+Increasing ionic strength – the ionic species stabilize the charged intermediate formed 
+during the reaction. 
+☐ 
+Inhibitor of undesired side-reactions – the mildly acidic salt buffers the basicity of 
+(iPr)2NEt and prevents premature cleavage of the Fmoc protecting group. 
+☐ 
+Solubilizer – the cesium salt of Fmoc-Val-OH is highly soluble in most organic solvents. 
+☐ 
+Swelling agent – the charged species compete with π-π interactions within the resin, 
+improving the accessibility of all linker groups. 
+ 
+Mechanism of the catalyzed, two-step process: 
+ 
+ 
+ 
+ 
+
+===== [P71/114] =====
+24.4 
+ 
+ 
+24.5 
+ 
+☐ 
+Slower – a carbocation intermediate is formed during the reaction which is 
+destabilized by the electronegative fluorine substituent. 
+☐ 
+Slower – the sterically demanding fluorine substituent hinders the approach of the 
+piperidine reagent. 
+☒ 
+Faster – a carbanion intermediate is formed during the reaction which is stabilized by 
+the electronegative fluorine substituent. 
+☐ 
+Faster – the fluorine substituent coordinates to the piperidine reagent, thus promoting 
+its reaction with the adjacent fluorenylmethyl group. 
+The reaction runs via an E1cB mechanism. Structure of the intermediate: 
+ 
+24.6 
+ 
+ 
+ 
+
+===== [P72/114] =====
+24.7 
+Tyr 
+PG-6 
+Gln 
+PG-8 (no PG is also a valid answer here) 
+Glu 
+PG-6 
+Arg 
+PG-3 
+Note: PG-8 (Xan) is not a common protecting group but the students should be able to deduce 
+its lability and deprotection mechanism by associating it with the common p-methoxybenzyl 
+(PMB) protecting group. 
+24.8 
+a. cleavage condition: 20% piperidine in DMF, 15 min YES 
+ 
+b. cleavage condition: 95% CF3CO2H, 60 min 
+ 
+NO 
+ 
+c. cleavage condition: 1% CF3CO2H in CH2Cl2, 15 min NO 
+ 
+
+===== [P73/114] =====
+d. cleavage condition: H2 (g), Pd on charcoal, 60 min YES 
+ 
+ 
+24.9 
+  
+ 
+24.10 
+Δm/z = 1937 – 1881 = 56 
+The increase in mass by 56 amu corresponds to a tert-butyl group. The tert-butyl carbocation is formed 
+as an intermediate during removal of Boc a tBu protecting groups. In the absence of additives, the tert-
+butyl carbocation may react with nucleophilic groups present in the peptide. The most probable sites 
+of attachment are aromatic sidechains of Phe and Tyr via electrophilic aromatic substitution. 
+Attachment to the N-terminal amino group of the peptide is less likely as this functionality is fully 
+protonated under the strongly acidic conditions. 
+ 
+ 
+24.11 
+General strategy: multiply yields for each step raised to the power corresponding to the 
+number of repetitions of this step 
+𝑌𝑖𝑒𝑙𝑑= 𝑙𝑜𝑎𝑑𝑖𝑛𝑔× 𝑑𝑒𝑝𝑟𝑜𝑡𝑒𝑐𝑡𝑖𝑜𝑛17 × 𝑐𝑜𝑢𝑝𝑙𝑖𝑛𝑔16 × 𝑐𝑙𝑒𝑎𝑣𝑎𝑔𝑒 
+a. 𝑌𝑖𝑒𝑙𝑑= 0.9 × 0.917 × 0.916 × 0.9 = 0.935 = 0.025 ⟹𝟐. 𝟓% 
+
+===== [P74/114] =====
+b. 𝑌𝑖𝑒𝑙𝑑= 0.9 × 0.9917 × 0.9716 × 0.9 = 0.42 ⟹𝟒𝟐% 
+
+===== [P75/114] =====
+Solution: 
+Gentian goes chemistry 
+25.1 
+with sugar moiety: 10 stereocenters ---> 210 = 1024 possible stereoisomers 
+without sugar moiety: 5 stereocenters ---> 25 = 32 possible stereoisomers 
+ 
+25.2 
+A 
+ 
+ 
+ 
+B 
+ 
+ 
+ 
+C 
+ 
+ 
+ 
+D 
+ 
+ 
+ 
+ 
+ 
+ 
+25.3 
+F 
+ 
+ 
+ 
+G 
+ 
+ 
+ 
+H 
+ 
+ 
+ 
+I 
+ 
+ 
+or tautomers 
+ 
+ 
+ 
+ 
+ 
+
+===== [P76/114] =====
+25.4 
+ 
+ 
+conditions E: Considering the FMO-interactions, the desired reaction must be conducted under 
+photochemical conditions. 
+ 
+25.5 
+conditions J: NaBH4 at 0 °C in MeOH 
+ 
+K 
+ 
+ 
+ 
+L 
+ 
+ 
+ 
+M 
+ 
+ 
+ 
+ 
+
+===== [P77/114] =====
+Solution - The Chemistry of Scent and Fragrance 
+ 
+26.1 
+ 
+The signs indicate in which direction the enantiomer rotates the plane of polarized light in a 
+polarimetry experiment. By convention, the (+) sign is dextrorotatory (clockwise), the (–) sign 
+is for compounds that have levorotatory (counter-clockwise) optical rotation. 
+ 
+26.2 
+ 
+ 
+ 
+26.3 
+a) (R)-isomer is always (–) 
+b) (S)-isomer is always (–) 
+c) (R)-isomer is always (+) 
+d) There is no relationship between the stereodescriptors. 
+The (R) and (S) designation describes the absolute configuration of a specific stereocenter in 
+the molecule, whereas the (+) and (–) prefixes describe a property of the molecule as a whole. 
+There is no relationship between the R/S designation and the sign of its specific rotation, (+) 
+or (–). We have to experimentally measure the optical rotation by polarimetry. 
+ 
+26.4 
+ 
+The measured optical rotation is –23°, which means it is levorotary. The major enantiomer in 
+the mixture therefore has to be the (–)-carvone (the R-enantiomer). 
+ 
+𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑚𝑖𝑥) = [𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛(𝑆) × 𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑆)] + [𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛(𝑅) × 𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑅)] 
+ 
+If we set 𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛(𝑆) = 𝑥, then 𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛(𝑅) = 1 – 𝑥 and 
+ 
+𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑚𝑖𝑥) = [𝑥× 𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑆)] + [(1– 𝑥) × 𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑅)] 
+ 
+We obtain: 
+– 23 = [𝑥× (+61)] + [(1– 𝑥) × (– 61) ] 
+ 
+Solve for 𝑥: 
+ 
+𝑥= 0.3114 
+
+===== [P78/114] =====
+(1– 𝑥) = 0.6885 
+ 
+The mixture consists of 69% of (R)-carvone and 31% of (R)-carvone. 
+ 
+The enantiomeric excess is of the mixture is 37.8%: 
+ 
+% 𝑒𝑒= (𝑅−𝑆)
+(𝑅+ 𝑆) = (69 −31)
+(100)
+= 38% 
+ 
+26.5 
+ 
+a) Distillation 
+b) Sublimation 
+c) Chiral column chromatography 
+d) Column chromatography on silica gel 
+ 
+ 
+26.6 
+ 
+ 
+ 
+ 
+Compound A – (+)-limonene nitrosochloride 
+Compound B – (–)-carvone oxime (the tautomer B’ also correct) 
+ 
+26.7 
+ 
+Since we start from an optically pure (–)-carvone, there are 4 possible stereoisomers that can 
+form: (2R,3R,5R), (2S,3R,5R), (2R,3S,5R), (2S,3S,5R). 
+ 
+ 
+ 
+
+===== [P79/114] =====
+The lowest energy conformation of (2R,3R,5R) isomer is the chair conformation with two 
+substituents in the equatorial position and one in the axial. 
+ 
+ 
+ 
+26.8 
+ 
+  
+ 
+Note: Deprotonation of D to give 6 is performed under thermodynamic conditions, while alkylation 
+of 6 with MeI under kinetic control. 
+ 
+Conditions F: 
+ 
+a) LiAlH4 
+b) NaOH 
+c) NaBH4 
+d) H2, Pd/C 
+ 
+26.9 
+ 
+ 
+a) Addition of 3Å molecular sieves 
+b) Addition of zinc powder 
+c) Using anhydrous toluene as solvent 
+d) Addition of anhydrous MgSO4 
+
+===== [P80/114] =====
+ 
+26.10 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== [P81/114] =====
+Solution – Vitamin C 
+ 
+27.1 
+ 
+27.2 
+ 
+ 
+27.3 
+ 
+☒ 
+Protecting group (a) 
+☐ 
+Solubilizing group (b) 
+☐ 
+Directing group (c) 
+ 
+27.4 
+ 
+ 
+27.5  
+ 
+Similar to e.g. a carboxylic acid RCOOH 
+ 
+ 
+
+===== [P82/114] =====
+ 
+27.6 
+ 
+ 
+
+===== [P83/114] =====
+Solution:  Antiviral Drug Tamiflu 
+ 
+28.1 
+  
+28.2 
+a. Cis 
+b. Trans 
+c. Syn 
+d. Anti 
+ 
+28.3 
+ 
+ 
+
+===== [P84/114] =====
+ 
+Reagent D: 
+ 
+ 
+ 
+ S                  £     S   £   £ 
+ 
+28.4 
+ 
+ 
+28.5 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== [P85/114] =====
+28.6 
+ 
+or  
+ 
+ 
+
+===== [P86/114] =====
+Solution: Diarylethenes as Photoswitches 
+29.1  
+6 π-electrons 
+ 
+29.2 
+conrotatory 
+ 
+29.3 
+ 
+ 
+29.4  
+a) diastereomers  
+c) epimers  
+ 
+29.5 
+4 products 
+ 
+29.6 
+b) enantiomers  
+ 
+ 
+29.7 
+ 
+ 
+
+===== [P87/114] =====
+29.8  
+a) presence of methyl groups instead of H-atoms prevents irreversible oxidation to form a polycyclic 
+aromatic system 
+c) the cyclopentene backbone prevents Z to E isomerization  
+ 
+29.9  
+b) the wavenumbers of the absorption maxima, relevant for photo switching between A and B, follow 
+𝜐̃𝑀𝐴𝑋,𝐴> 𝜐̃𝑀𝐴𝑋,𝐵  
+e) the absorption spectrum of A is represented by the straight line  
+f) the absorption spectrum of B is represented by the dashed lines 
+ 
+29.10  
+500 - 650 nm 
+ 
+29.11 
+Appropriate Pd0 catalyst or precursor e.g. [Pd(PPh3)4] and an aryl halide e.g PhI 
+ 
+ 
+29.12  
+ 
+ 
+29.13 
+a) deprotonation and transmetalation (J to K) 
+b) metal-catalysed cross coupling reaction (K to L) 
+c) halogen-metal exchange (M to N) 
+d) oxidation by stoichiometric amounts of a transition metal  
+e) olefin cross-metathesis 
+ 
+ 
+
+===== [P88/114] =====
+Solution: Studies on Vitamin B12 
+ 
+30.1 
+A 
+ 
+ 
+B 
+ 
+ 
+ 
+C 
+ 
+ 
+ 
+D 
+ 
+ 
+E 
+ 
+ 
+ 
+ 
+The sequence from the carboxylic acid intermediate to E is known as Arndt-Eistert homologation. 
+ 
+30.2  
+Intermediate A takes part in a Diels-Alder reaction. SnCl4 acts as Lewis acid, lowering the energy of 
+the LUMO orbital and facilitating reactivity. A more complete explanation can be given via FMOs. 
+ 
+ 
+
+===== [P89/114] =====
+ 
+30.3  
+Note that in the following structures (especially G, H, I, M and N ) various tautomers are in principle 
+valid answers. The structures presented here are what was observed by the researchers, more 
+broadly If there are no additional hints given (i.e. spectroscopic data) the students are not required 
+to know whether a given structure (i.e. H) exists as the Imine, the enamine, or a mixture thereof. 
+F 
+ 
+ 
+ 
+G 
+ 
+ 
+ 
+H 
+ 
+ 
+ 
+I 
+ 
+ 
+ 
+ 
+ 
+30.4 
+J 
+ 
+ 
+ 
+K 
+ 
+ 
+ 
+ 
+ 
+
+===== [P90/114] =====
+ 
+30.5 
+L 
+ 
+I2 
+M 
+ 
+ 
+ 
+N 
+ 
+PR3 
+(like e.g. P(OEt)3 or 
+P(CH2CH2CN)3) 
+ 
+30.6  
+The coordination of the Zn(II) brings together the reacting termini – thereby accelerating the reaction 
+(preorganization). 
+30.7  
+ 
+ 
+ 
+
+===== [P91/114] =====
+30.8 
+Under thermal conditions, the reaction is disrotatory, with both residues (in the example from 
+Vitamin B12 The H and methyl group) ending up syn with respect to each other.
+ 
+30.9  
+Under photochemical conditions, an electron is promoted into the SOMO, resulting in a conrotatory 
+ring closure: 
+ 
+
+===== [P92/114] =====
+Solution: Essential Medicines 
+Part A 
+1.1.  
+Formula 
+Trade name (example) 
+Medical use 
+C 
+CharcoAid 
+Poisonings (non-specific 
+antidote) 
+Fe4[Fe(CN)6]3 
+Radiogardase 
+Thallium and radioactive caesium 
+poisonings 
+As2O3 
+Trisenox 
+Cancer 
+FeSO4·7H2O 
+Feosol 
+Iron deficiency 
+Na2[Fe(CN)5(NO)]·2H2O 
+Nipride 
+Hypertensive crisis (high blood 
+pressure) 
+KMnO4 
+Permitabs 
+Dermatological infections 
+BaSO4 
+Varibar 
+X-ray imaging (radiocontrast 
+agent) 
+I2 
+Iodosorb 
+Iodine deficiency, antiseptic 
+[Ag(NH3)2]F 
+Saforide 
+Dental caries prevention, 
+antimicrobial 
+ 
+ 
+
+===== [P93/114] =====
+1.2.  
+Vial 
+Compound 
+Reasoning 
+1 
+C 
+Black powder, insoluble in water and petroleum ether 
+2 
+FeSO4·7H2O 
+Blue-green crystals, colourless to light-green solution in water 
+depending on the concentration, insoluble in petroleum ether 
+3 
+KMnO4 
+Purple-black crystals, purple solution in water, insoluble in petroleum 
+ether 
+4 
+I2 
+Grey solid, slightly and slowly dissolves in water to form a light-brown 
+solution, purple solution in petroleum ether 
+1.3.  
+Conditions 
+Reaction equation with observations 
+without 
+H2SO4 
+3FeSO4 + KMnO4 + 2H2O = 3Fe(OH)SO4 + KOH + MnO2↓ 
+or 6FeSO4 + 2KMnO4 + 4H2O = [Fe(OH)2]2SO4 + 4Fe(OH)SO4 + K2SO4 + 2MnO2↓ 
+(disappearance of purple colour, brown precipitate, colourles solution) 
+with H2SO4 
+10FeSO4 + 2KMnO4 + 8H2SO4 = 5Fe2(SO4)3 + K2SO4 + 2MnSO4 + 8H2O 
+(disappearance of purple colour, colourless solution) 
+Part B 
+1.4. 
+ 
+Formula 
+Letter 
+Medical use 
+NaNO2 
+C 
+Cyanide poisoning 
+NaHCO3 
+A 
+Severe metabolic acidosis  
+Na2S2O3 
+D 
+Cyanide poisoning and fungal 
+skin infections 
+NaF 
+B 
+Dental caries prevention  
+NaClO 
+E 
+Disinfectant 
+ 
+1.5.  
+Compound 
+Formula 
+Reaction(s) equation(s) with observations 
+I 
+NaClO 
+4NaClO + 2H2SO4 = 2Na2SO4 + Cl2↑ + O2↑ + 2H2O (green solution, gas) 
+NaClO + 2FeSO4 + H2O = NaCl + 2Fe(OH)SO4↓ 
+(brown precipitate) 
+5NaClO + I2 (org) + H2O = 5NaCl + 2HIO3  
+(disappearance of the purple colour of the organic phase) 
+
+===== [P94/114] =====
+II 
+NaHCO3 
+2NaHCO3 + H2SO4 = Na2SO4 + 2H2O + 2CO2↑ (odourless colourless gas) 
+2NaHCO3 + FeSO4 = FeCO3↓ + Na2SO4 + H2O + CO2↑ (green precipitate 
+which turns brown with time due to oxidation on air, the formation of gas is 
+hardly visible) 
+III 
+NaF 
+2NaF + FeSO4 = FeF2↓ + Na2SO4 (pale yellow opaque solution, slow 
+formation of precipitate) 
+IV 
+NaNO2 
+2NaNO2 + 4FeSO4 + 2H2SO4 + 8H2O = 2[Fe(NO)(H2O)5]SO4 + Fe2(SO4)3 + 
+Na2SO4 (brown solution due to formation of nitrosyl complex) 
+5NaNO2 + 2KMnO4 + 3H2SO4 = 5NaNO3 + 2MnSO4 + K2SO4 + 3H2O  
+(purple colour disappearance, colourless solution) 
+V 
+Na2S2O3 
+Na2S2O3 + H2SO4 = Na2SO4 + SO2↑ + S↓ + H2O 
+(colloidal precipitate, odorous gas) 
+3Na2S2O3 + 8KMnO4 + H2O = 3K2SO4 + 8MnO2↓ + 3Na2SO4 + 2KOH 
+(purple colour disappearance, dark-brown precipitate) 
+5Na2S2O3 + 8KMnO4 + 7H2SO4 = 4K2SO4 + 8MnSO4 + 5Na2SO4 + 7H2O 
+(purple colour disappearance, colourless solution) 
+2Na2S2O3 + I2 (org) = Na2S4O6 + 2NaI (disappearance of the purple colour of the 
+organic phase) 
+Part C 
+1.6. 
+ 
+Mixture 
+Compound 
+Medical use 
+1 
+Li2CO3 
+Bipolar disorders 
+KI 
+Hyperthyroidism, radiation accidents, 
+fungal infections 
+2 
+MgSO4 
+Anticonvulsant 
+ZnSO4 
+Diarrhoea 
+3 
+CaCl2 
+Corresponding metal supplement 
+CH3COOH 
+Infections of the ear canal 
+1.7. 
+ 
+Mixtures 
+A 
+B 
+C 
++A 
+ 
+white ↓ 
+– 
++B 
+white ↓ 
+ 
+colourless ↑, then 
+white ↓ (excess of B) 
++C 
+– 
+colourless ↑ 
+ 
+1.8. 
+ 
+A 
+ 
+B 
+ 
+C 
+MgSO4 
+ZnSO4 
+ 
+Li2CO3 
+KI 
+ 
+CaCl2 
+CH3COOH 
+
+===== [P95/114] =====
+ 
+ 
+ 
+Combination 
+Ionic equation(s) 
+A+B 
+2Mg2+ + 3CO32– + 2H2O = (MgOH)2CO3↓ + 2HCO3– 
+2Zn2+ + 3CO32– + 2H2O = (ZnOH)2CO3↓ + 2HCO3– 
+A+C 
+If recommended concentrations are used, there are no visible observations. However, if 
+calcium salt is prepared with a higher concentration, then the white precipitate can be 
+observed upon mixing with sulfates: Ca2+ + SO42– = CaSO4↓ 
+B+C 
+When C is added to B dropwise: CO32– + 2CH3COOH = CO2↑ + 2CH3COO– + H2O 
+When B is added to C dropwise: 2CH3COOH + CO32– = CO2↑ + 2CH3COO– + H2O, 
+then: Ca2+ + CO32– = CaCO3↓ (when the excess of B is used) 
+ 
+
+===== [P96/114] =====
+Solution: Cantons of Switzerland 
+Chemicals 
+Chemical 
+Hazards 
+GHS Hazard Statements 
+Zinc formate, Zn(HCOO)2 (557-
+41-5) 
+Harmful 
+Environmental hazard 
+H302, H319, H410 
+P264, P280, P301+P330+P331, 
+P312, P337+P313 
+Sodium tungstate dihydrate, 
+Na2WO4·2H2O (10213-10-2) 
+Harmful 
+H302 
+P280, P301+P312, 
+P303+P361+P353, 
+P305+P351+P338 
+Strontium hydroxide 
+octahydrate, Sr(OH)2·8H2O 
+(1311-10-0) 
+Corrosive 
+H314 
+P280, P301+P330+P331, 
+P303+P361+P353, 
+P305+P351+P338, P310 
+Barium sulfide, BaS (21109-95-
+5) 
+Toxic 
+Corrosive 
+Environmental hazard 
+H290, H301, H314, H332, H400 
+P260, P273, P280, 
+P303+P361+P353, 
+P304+P340+P310, 
+P305+P351+P338 
+Aluminium iodide, AlI3 (7784-
+23-8) 
+Corrosive 
+H314 
+P260, P280, P301+P330+P331, 
+P303+P361+P353, 
+P304+P340+P310, 
+P305+P351+P338 
+Ammonia solution, NH3, 1 M 
+(1336-21-6) 
+Corrosive 
+Environmental hazard 
+H315, H318, H410 
+P264, P273, P280, P302+P352, 
+P305+P351+P338, P332+P313 
+Sulfuric acid, H2SO4, 1 M (7664-
+93-9) 
+Corrosive 
+H290, H315, H319 
+P234, P264, P280, P302+P352, 
+P305+P351+P338, P332+P313 
+Cesium formate, CsHCOO 
+(3495-36-1) 
+Harmful 
+Health hazard 
+H302, H319, H371, H373 
+P301+P312+P330, 
+P305+P351+P338, P308+P311 
+Cadmium formate, Cd(HCOO)2 
+(4464-23-7) 
+Toxic 
+Health hazard 
+Environmental hazard 
+H301+H331, H351, H373, H410 
+P202, P260, P264, P273, 
+P301+P310, P304+P340+P311 
+Calcium formate, Ca(HCOO)2 
+(544-17-2) 
+Corrosive 
+H318 
+P280, P305+P351+P338+P310 
+Zinc dust, Zn (7440-66-6) 
+Environmental hazard 
+H410 
+P273, P391, P501 
+Copper(II) formate 
+tetrahydrate, Cu(HCOO)2·4H2O, 
+(5893-61-8) 
+Harmful 
+Corrosive 
+Environmental hazard 
+H302, H315, H318, H335, H410 
+P280, P301+P330+P331, 
+P302+P352, P304+P340, 
+P305+P351+P338, P310, 
+P332+P313 
+Vanadyl sulfate hydrate, 
+VOSO4·xH2O (123334-20-3) 
+Toxic 
+Environmental hazard 
+H301, H411 
+P264, P270, P273, P301+P310, 
+P391, P405 
+Potassium permanganate 
+solution, KMnO4, 1 wt% (7722-
+64-7) 
+Oxidizing 
+Corrosive 
+Harmful 
+Health hazard 
+Environmental hazard 
+H272, H302, H314, H361d, 
+H373, H410 
+P210, P260, P273, P280, 
+P303+P361+P353, 
+P305+P351+P338 
+
+===== [P97/114] =====
+*It is recommended to prepare 1–5 wt% solutions (at least 20 ml per student) of the encoded 
+compounds. The 5 wt% solutions of salts containing WO42–, Al3+, Cd2+, Ca2+, Cu2+, and VO2+ ions provide 
+more clear observations in comparison with 1 wt% solutions. Some ions that do not participate in 
+identification reactions could be substituted with other inert ions (see suggestions further). Solutions 
+of some encoded compounds could be simulated using a mixture of compounds of targeted ions with 
+inert counterions (see suggestions further). Warn the students about the implemented changes. 
+Recommended amount for Zn dust – at least 100 mg per student. 
+Glassware and Equipment 
+Item 
+Quantity 
+Test tube rack 
+1 
+Permanent marker 
+1 
+Closed vials with solutions 1–5 
+5 
+Closed vials with solutions CH-1, CH-2, CH-3 
+3 
+Closed vials with solutions A, B 
+2 
+Closed vials with NH3, H2SO4, KMnO4 solutions 
+3 
+Closed vial with Zn dust 
+1 
+Test tubes 
+At least 20 
+Plastic Pasteur pipettes 
+13 
+Wash bottle with distilled water 
+1 
+Small spatula for Zn dust 
+1 
+ 
+Part A 
+Note: the chemistry of tungsten (W) and titanium (Ti) won’t be a part of the practical exam.  
+*The tungstate (WO42–) could be substituted with phosphate (PO43–). In this case, proceed as if it would 
+correspond to the second letter W in the canton’s code. Warn the students which anion they are working 
+with. 
+2.1.  
+Anion 
+Canton code(s) 
+Example of the compound 
+formate (HCOO–) 
+ZH 
+SH 
+Zn(HCOO)2 
+Sr(HCOO)2 
+hydroxide (OH–) 
+SO 
+Sr(OH)2 
+iodide (I–) 
+AI 
+TI 
+AlI3 
+TiI3 (violet solution) 
+sulphide (S2–) 
+BS 
+VS 
+BaS 
+no example of soluble salt 
+tungstate (WO42–) 
+or phosphate (PO43–, letter W) 
+NW 
+OW 
+Na2WO4 or Na3PO4 
+no example of soluble salt 
+2.2.  
+Solution 
+1 
+Zn(HCOO)2 
+2 
+Na2WO4 or 
+Na3PO4 
+3 
+Sr(OH)2 
+4 
+BaS 
+5 
+AlI3 
++1 
+Zn(HCOO)2 
+ 
+white ↓ 
+white ↓ 
+(no dissolution 
+in excess of 1) 
+white ↓ 
+– 
++2 
+white ↓ 
+ 
+white ↓ 
+white ↓ 
+white ↓ 
+
+===== [P98/114] =====
+Na2WO4 or 
+Na3PO4 
++3 
+Sr(OH)2 
+white ↓ 
+(no dissolution 
+in excess of 3) 
+white ↓ 
+ 
+white ↓ (small 
+amount of 
+precipitate) 
+white ↓, then 
+solution 
+(excess of 3) 
++4 
+BaS 
+white ↓ 
+white ↓ 
+white ↓ (small 
+amount of 
+precipitate) 
+ 
+white ↓ 
+(opacity)  
+(+ odorous ↑)*  
++5 
+AlI3 
+– 
+white ↓ 
+solution, then 
+white ↓  
+(excess of 5) 
+white ↓  
+(+ odorous ↑)* 
+ 
++NH3 
+white ↓, then 
+solution 
+(excess of NH3) 
+– 
+– 
+– 
+white ↓ 
++H2SO4 
+– 
+If Na2WO4: 
+yellow ↓ 
+(opacity, can 
+be slow if low 
+concentrations 
+of WO42– are 
+used) 
+If Na3PO4: – 
+white ↓  
+white ↓  
+(+ odorous ↑)* 
+– 
+*The formation of H2S as a gas is hardly observable. However, it can be confirmed by the characteristic 
+smell or a test with paper soaked in Pb2+, Ag+, or Cd2+ salt solution. 
+2.3. 
+ 
+1 
+2 
+3 
+4 
+5 
+Zn(HCOO)2 
+Na2WO4 
+Sr(OH)2 
+ 
+Saturated solution. 
+Filtration may be 
+required. Use it 
+freshly prepared 
+and store it in a 
+closed bottle. 
+BaS 
+ 
+Filtration may be 
+required 
+depending on the 
+quality of the 
+chemical. Use it 
+freshly prepared 
+and store it in a 
+closed bottle. 
+AlI3 
+ 
+Carefully 
+dissolve the salt 
+in small 
+portions. It may 
+form a pale 
+yellow solution 
+due to 
+contamination 
+with iodine. 
+* If these chemicals are not available, the following substitutes can be used: 
+1 
+2 
+3 
+4 
+5 
+Zn(CH3COO)2 
+Zn(NO3)2 
+ZnCl2 
+ 
+Na(HCOO) can 
+also be added, 
+but formate ion 
+is not necessary 
+here. 
+Na3PO4 
+ 
+Analogous to 
+Na2WO4, it gives 
+white precipitates 
+with Zn2+, Sr2+, Ba2+, 
+and Al3+, but no 
+precipitate with H+. 
+Sr(CH3COO)2 + 
+NaOH 
+Sr(NO3)2 + NaOH 
+SrCl2 + NaOH 
+ 
+(filtration may be 
+required) 
+Ba(CH3COO)2 + 
+Na2S 
+Ba(NO3)2 + Na2S 
+BaCl2 + Na2S 
+Al(NO3)3 
+AlCl3 
+ 
+KI can also be 
+added, but 
+iodide ion is not 
+necessary here. 
+
+===== [P99/114] =====
+2.4. 
+ 
+Combination 
+Ionic equation(s) 
+1+2 
+Zn2+ + WO42– = ZnWO4↓  
+If Na3PO4 is used as 2: 3Zn2+ + 2PO43– = Zn3(PO4)2↓ (or hydroxyphosphate) 
+1+3 
+Zn2+ + 2OH– = Zn(OH)2↓ 
+(saturated solution of Sr(OH)2 is not basic enough to completely dissolve Zn(OH)2 
+and form the hydroxo complex: Zn(OH)2 + 2OH– = [Zn(OH)4]2–) 
+1+4 
+Zn2+ + S2– = ZnS↓ 
+1+5 
+– 
+2+3 
+Sr2+ + WO42– = SrWO4↓  
+If Na3PO4 is used as 2: 3Sr2+ + 2PO43– = Sr3(PO4)2↓ (or hydroxyphosphate) 
+2+4 
+Ba2+ + WO42– = BaWO4↓ 
+If Na3PO4 is used as 2: 3Ba2+ + 2PO43– = Ba3(PO4)2↓ (or hydroxyphosphate) 
+2+5 
+2Al3+ + 3WO42– = Al2(WO4)3↓  
+If Na3PO4 is used as 2: Al3+ + PO43– = AlPO4↓ (or hydroxyphosphate) 
+3+4 
+Sr2+ + S2– = SrS↓  
+(small amount of precipitate as it is slightly soluble) 
+3+5 
+Al3+ + 3OH– = Al(OH)3↓ 
+In excess of 3: Al(OH)3 + OH– = [Al(OH)4]– (or [Al(OH)6]3–) 
+4+5 
+2Al3+ + 3S2– + 6H2O = 2Al(OH)3↓ + 3H2S↑ 
+1+NH3 
+Zn2+ + 2NH3 + 2H2O = Zn(OH)2↓ + 2NH4+ 
+In excess of NH3: Zn(OH)2 + 4NH3 = [Zn(NH3)4]2+ + 2OH– 
+1+H2SO4 
+– 
+2+NH3 
+– 
+2+H2SO4 
+2H+ + WO42– = WO3·H2O↓ 
+If Na3PO4 is used as 2: H+ + PO43– = HPO42– (or H2PO4–, or H3PO4) – no visible 
+observations 
+3+NH3 
+– 
+3+H2SO4 
+H+ + OH– = H2O 
+Sr2+ + SO42– = SrSO4↓ 
+4+NH3 
+– 
+4+H2SO4 
+2H+ + S2– = H2S↑ 
+Ba2+ + SO42– = BaSO4↓ 
+5+NH3 
+Al3+ + 3NH3 + 3H2O = Al(OH)3↓ + 3NH4+  
+(no dissolution in excess of NH3) 
+5+H2SO4 
+– 
+ 
+Part B 
+2.5. 
+ 
+Colourless 
+Ca(HCOO)2 
+Cd(HCOO)2 
+CsHCOO 
+Coloured 
+Cr(HCOO)3 
+Co(HCOO)2 
+Cu(HCOO)2 
+ 
+ 
+
+===== [P100/114] =====
+2.6.  
+Vial 
+Compound 
+Ionic equation(s) with observations 
+CH-1 
+CsHCOO 
+– 
+CH-2 
+Cd(HCOO)2 
+Cd2+ + 2NH3 + 2H2O = Cd(OH)2↓ + 2NH4+ (white precipitate or opacity if 
+lower concentrations of Cd2+ are used) 
+Cd(OH)2 + 6NH3 = [Cd(NH3)6]2+ + 2OH– (dissolution in the excess of 
+ammonia) 
+CH-3 
+Ca(HCOO)2 
+Ca2+ + SO42– = CaSO4↓ (white precipitate, slow) 
+* If these chemicals are unavailable, other soluble salts of Cs+ (or any other alkali metal), Cd2+, and Ca2+ 
+can be used, for example, acetates, nitrates, and chlorides. 
+* If Cs salt (but not formate) is available, you can demonstrate to the students the reaction of CsMnO4 
+precipitation upon it reaction with KMnO4. Purple crystals are formed. 
+2.7.  
+Chosen 
+anions 
+S2– 
+WO42– or 
+PO43– 
+ 
+Vial 
+Ionic equation(s) with observations 
+CH-1 
+– 
+CH-2 
+Cd2+ + S2– = CdS↓ (yellow precipitate) 
+and 
+Cd2+ + WO42– = CdWO4↓ (white precipitate)  
+or 3Cd2+ + 2PO43– = Cd3(PO4)2↓ (or hydroxyphosphate, white precipitate) 
+CH-3 
+Ca2+ + S2– = CaS↓ (small amount of precipitate as it is slightly soluble, may not be 
+spotted instantly) 
+and 
+Ca2+ + WO42– = CaWO4↓ (white precipitate) 
+or 3Ca2+ + 2PO43– = Ca3(PO4)2↓ (or hydroxyphosphate, e.g., Ca5(PO4)3OH, white 
+precipitate) 
+Part C 
+2.8. 
+ 
+Vial 
+Cation 
+Associated 
+code(s) 
+A 
+Cu2+ 
+CH 
+B 
+VO2+ 
+VD 
+VS 
+ 
+ 
+ 
+
+===== [P101/114] =====
+ 
+Combination 
+Ionic equation(s) 
+A+NH3 
+Cu2+ + 2NH3 + 2H2O = Cu(OH)2↓ + 2NH4+ (blue precipitate) 
+Cu(OH)2 + 4NH3 + 2H2O = [Cu(NH3)4(H2O)2]2+ + 2OH– (dark blue solution) 
+A+Zn(H+) 
+Cu2+ + Zn = Cu↓ + Zn2+ (solution turns from blue to colourless) 
+B+NH3 
+VO2+ + 2NH3 + 2H2O = VO(OH)2↓ + 2NH4+ (brown precipitate) 
+No dissolution in excess of NH3 
+B+Zn(H+) 
+2VO2+ + Zn + 4H+ = 2V3+ + Zn2+ + 2H2O (green solution) 
+2V3+ + Zn(H+) = 2V2+ + Zn2+ (violet solution) 
+2.9. 
+A (CH) – Cu(HCOO)2, test with KMnO4 (without or with H2SO4). B (VS) – VOSO4, test with 
+Ca(HCOO)2 (CH-3). 
+Vial 
+Anion 
+Reaction equation(s) with observations 
+A 
+HCOO– 
+6Cu(HCOO)2 + 8KMnO4 + H2O = 8MnO2↓ + 3(CuOH)2CO3↓ + 8KHCO3 + 
+CO2↑ (disappearance of purple colour, green to brown precipitate, gas 
+evolution not observable) 
+or 
+5Cu(HCOO)2 + 4KMnO4 + 11H2SO4 = 5CuSO4 + 2K2SO4 + 4MnSO4 + 10CO2↑ 
++ 16H2O (disappearance of purple colour, slow) 
+B 
+SO42– 
+VOSO4 + Ca(HCOO)2 = VO(HCOO)2 + CaSO4↓ (white precipitate, slow) 
+*If Cu(HCOO)2 is not available, either use a mixture of Cu(CH3COO)2 or Cu(NO3)2 and Na(HCOO) 
+solutions, or dissolve Cu(OH)2 in a solution of HCOOH. 
+2.10. Bonus question:  
+□ polyethylene 
+□ proteins 
+□ fats 
+□ starch 
+☑ cellulose 
+ 
+ 
+ 
+
+===== [P102/114] =====
+Solution: A Simple Aldol Condensation 
+3.1. Answer depends on the student’s TLC and should be consistent with their observations. 
+3.2. Answer depends on the student’s TLC and should be consistent with their observations. 
+3.3. The used 1.3 mL of cinnamaldehyde correspond to 
+1.3 mL ∙1.05
+g
+mL = 1.37 g, i. e. 
+1.37 g
+132.16 g
+mol
+= 0.0103 mol of the compound. 
+Theoretically, they yield an equimolar amount of product, i. e.  
+0.0103 mol ∙172.23
+g
+mol = 1.8 g of product. 
+3.4. NaOH is not consumed in the reaction, which works also with 3 equivalents of NaOH.  
+3.5. Structure of the aldol intermediate: 
+ 
+ 
+ 
+
+===== [P103/114] =====
+Solution: Dihydroxylation of Oleic Acid 
+4.1. Answer depends on the student’s TLC and should be consistent with their observations. 
+4.2. The product of the above reaction does not contain any UV-active functional group (functional 
+group absorbing UV light in the wavelength range of a typical UV lamp). Therefore, it does not 
+show under the UV lamp. On the other hand, KMnO4 (purple) from the staining solution oxidizes 
+the product (and other oxidizable compounds) and its consumption leaves whitish spots on a 
+purple background. 
+4.3. In the above reaction, 1.6 equivalents of KMnO4 are used in relation to oleic acid. After 
+dihydroxylation of the latter, the excess of permanganate is reduced by sodium sulfite, first to 
+manganese dioxide (basic solution), then to Mn(II) (acidic solution). The elimination of excess 
+KMnO4 prevents the product from being further oxidized (cleavage of the CC-bond of the diol unit 
+under formation of carboxy termini). 
+4.4. The permanganate ion can approach the double bond from either side of the plane defined by 
+the double bond unit of oleic acid to effectuate the cis-transfer of two O-atoms. This results in 
+the formation of two product enantiomers. 
+ 
+4.5. The cis-dihydroxylation product of the shown dicarboxylic acid is achiral and it is formed as a single 
+stereoisomer. 
+ 
+
+===== [P104/114] =====
+Solution: Synthesis of Lidocaine 
+5.1. Answer depends on the student’s TLC and should be consistent with their observations. 
+5.2. Answer depends on the student’s TLC (if applicable) and should be consistent with their 
+observations. 
+5.3. Answer depends on the student’s TLC (if applicable) and should be consistent with their 
+observations. 
+5.4. After completion of the reaction, the reaction mixture is washed multiple times with water in 
+order to remove the side product diethylammonium chloride and excess diethylamine. 
+ 
+ 
+
+===== [P105/114] =====
+5.5. a) Amount of N-(2,6-dimethylphenyl)chloroacetamide used in the reaction: 
+1 g
+197.66 g
+mol
+= 5.06 ∙10−3 mol 
+Amount of diethylamine used in the reaction: 
+2.1 mL ∙0.706 g
+mL
+73.14 g
+mol
+= 20.27 ∙10−3 mol 
+Consequently, the molar ratio N-(2,6-dimethylphenyl)chloroacetamide to diethylamine is: 
+20.27 ∙10−3
+5.06 ∙10−3 = 4.01 
+In other words, ca. 4 equivalents of diethylamine have been used in relation to N-(2,6-
+dimethylphenyl)chloroacetamide. 
+b) In the course of the reaction, a part of diethylamine, which acts as a nucleophile and a base at 
+the same time, is protonated (the reaction formally generates one equivalent of HCl). The 
+protonated part (= diethylammonium ion) is no longer available for the nucleophilic substitution 
+with N-(2,6-dimethylphenyl)chloroacetamide. It needs to be compensated for by using an excess 
+of diethylamine in the reaction. 
+5.6. 
+ 
+ 
+ 
+ 
+H
+N
+O
+N
+H
+Cl
+
+===== [P106/114] =====
+Solution: Transformation of Vanillin to Vanillyl Alcohol 
+6.1. Answer depends on the student’s TLC and should be consistent with their observations. 
+6.2. In the above procedure, vanillin is reduced to vanillyl alcohol. 
+6.3. The gas evolving after the addition of HCl (aq) is hydrogen (H2). 
+6.4. Yes, the reaction could still come to completion, because each equivalent of NaBH4 can transfer 
+more than one hydride to the carbonyl group of vanillin. 
+
+===== [P107/114] =====
+Solution: Colourful Copper 
+Complex 
+A 
+B 
+C 
+D 
+E 
+Colour 
+Light blue 
+Dark Blue 
+Light blue 
+Violet 
+Green 
+Molecular 
+formula 
+[CuH12O6]2+ 
+[CuH16N4O2]2+ 
+K2[CuC4H4O10] 
+[CuC10H18O6] 
+[CuC14H12N2O4] 
+7.1. 
+ 
+7.2. Correct answer: “Precipitation of Cu(OH)2” 
+7.3. Calculation based on 𝑚𝑝𝑟𝑒𝑝= 225.0 mg X (CuCl2) being used: 
+𝑚𝑖𝑠𝑜𝑙= 562.0 mg expected 
+𝑀𝑊Cu(C7H6NO2)2 = 𝑀𝑊Cu + 14 ∗𝑀𝑊C + 12 ∗𝑀𝑊H + 2 ∗𝑀𝑊N + 4 ∗𝑀𝑊O
+= 63.55 g
+mol + 14 ∗12.01 g
+mol + 14 ∗1.008 g
+mol + 2 ∗14.07 g
+mol + 4
+∗16.00 g
+mol
+= 335.9 g
+mol 
+𝑛Cu,𝑖𝑠𝑜𝑙=
+𝑚𝑠𝑜𝑙𝑖𝑑
+𝑀𝑊Cu(C7H6NO2)2
+= 1.67 mmol 
+The initial mass of copper is therefore calculated as: 
+𝑚Cu,𝑖𝑠𝑜𝑙= 𝑛Cu,𝑖𝑠𝑜𝑙∗𝑀𝑊Cu = 1.67 mmol ∗63.55 g
+mol = 106.1 mg 
+The copper content is therefore calculated as: 
+𝑤𝑡%Cu,𝑖𝑠𝑜𝑙= 𝑚Cu,𝑖𝑠𝑜𝑙
+𝑚𝑝𝑟𝑒𝑝
+= 47.2% 
+7.4. Calculation based on 𝑚𝑡𝑖𝑡𝑟= 100.0 mg X (CuCl2) being used: 
+
+===== [P108/114] =====
+𝑛Cu,𝑡𝑖𝑡𝑟= 𝑉𝑠𝑎𝑚𝑝𝑙𝑒∗
+𝑉𝑡𝑖𝑡𝑟
+𝑉𝑎𝑙𝑖𝑞𝑢𝑜𝑡
+∗[EDTA]𝑠𝑡𝑎𝑛𝑑𝑎𝑟𝑑= 0.500 L ∗7.44 mL
+50.00 mL ∗10.0 mM = 0.74 mmol 
+𝑚Cu,𝑡𝑖𝑡𝑟= 𝑛Cu,𝑡𝑖𝑡𝑟∗𝑀𝑊Cu = 0.74 mmol ∗63.55 g
+mol = 47.0 mg 
+𝑤𝑡%Cu,𝑡𝑖𝑡𝑟= 𝑚Cu,𝑡𝑖𝑡𝑟
+𝑚𝑡𝑖𝑡𝑟
+= 47.0% 
+ 
+ 
+
+===== [P109/114] =====
+7.5. Based on the provided information, the anion of an anhydrous Cu(II) salt needs to be identified: 
+𝑤𝑡%Cu =
+𝑀𝑊Cu
+𝑀𝑊𝑎𝑛𝑖𝑜𝑛+ 𝑀𝑊Cu
+ 
+𝑀𝑊𝑎𝑛𝑖𝑜𝑛= 𝑀𝑊Cu ∗1 −𝑤𝑡%Cu
+𝑤𝑡%Cu
+= 63.55 g
+mol ∗1 −0.473
+0.473
+= 70.81 g
+mol 
+This corresponds to twice the molecular weight of chlorine (𝑀𝑊= 35.45 g/mol). Therefore, it 
+can be concluded that the sample was anhydrous Cu(II) chloride, CuCl2. Near misses such as 
+carbonate (𝑀𝑊= 60.01 g/mol) or azide (𝑀𝑊= 42.03  g/mol) can be excluded by their Cu(II) 
+salts being insoluble in water. 
+7.6. Answer depends on student’s preformance and should be consistent with their observations. 
+
+===== [P110/114] =====
+Hard Water – Easy Titrations 
+Chemicals:  
+Chemical 
+State 
+Comment 
+GHS Hazard Statements 
+Water Sample W 
+Liquid 
+Prepared from 
+CaCl2·2H2O (10035-04-
+8), MgCl2·6H2O (7791-
+18-6), and NaHCO3 
+(144-55-8) 
+H319; P264, P280, 
+P305+P351+P338, 
+P337+P313 
+0.010 M HCl standard 
+solution (7647-01-0) 
+Liquid 
+ 
+Not a hazardous 
+substance or mixture 
+according to Regulation 
+(EC) No 1272/2008. 
+1.0 M HCl solution 
+(7647-01-0) 
+Liquid 
+Corrosive 
+H290; P234, P390 
+Methyl orange solution 
+(10 g/L in EtOH) 
+Liquid 
+Prepared from methyl 
+orange (547-58-0) and 
+EtOH (64-17-5) 
+Flammable 
+H225, H301, H319; P210, 
+P233, P240, P241, P242, 
+P264, P270, P301+P310, 
+P305+P351+P338, P405, 
+P501 
+0.010 M EDTA standard 
+solution 
+Liquid 
+Prepared from EDTA 
+disodium salt dehydrate 
+(6381-92-6) 
+H332, H373, H412; P260, 
+P271, P273, 
+P304+P340+P312, P314, 
+P501 
+1.0 M NaOH (1310-73-2) Liquid 
+Corrosive 
+H290; P234, P390 
+Buffer solution (pH = 10, 
+cHB+ + cB = 8.8 M) 
+Liquid 
+Prepared from NH4Cl 
+(12125-02-9) and NH3 
+(25%, w/w, in H2O) 
+(1336-21-6) 
+H302, H314, H319, H335, 
+H410; P261, P264, P270, 
+P271, P273, P280, 
+P303+P361+P353, 
+P305+P351+P338, 
+P310+P312, P337+P313 
+
+===== [P111/114] =====
+Eriochrome® Black T 
+(1 wt% in NaCl) 
+Solid 
+Prepared from 
+Eriochrome® Black T 
+(1787-61-7) and NaCl 
+(7647-14-5) 
+H319, H441; P264, P273, 
+P280, P305+P351+P338, 
+P337+P313, P391 
+Murexide (1 wt% in 
+NaCl)  
+Solid 
+Prepared from 
+Murexide (3051-09-0) 
+and NaCl (7647-14-5) 
+Not a hazardous 
+substance or mixture 
+according to Regulation 
+(EC) No 1272/2008. 
+ 
+Glassware and Equipment: 
+Item 
+Count 
+Intended Use 
+Volumetric flask, 500 mL 
+1 
+Distribution of W to students 
+Bottle, 200 mL 
+1 
+Distribution of EDTA 
+standard soltution to 
+students 
+Bottle, 100 mL 
+1 
+Distribution of HCl standard 
+solution to students 
+Bottle, 50 mL 
+3 
+Distribution of 1.0 M HCl (1), 
+1.0 M NaOH (1), buffer 
+solution (1) to students 
+Vial, 10 mL 
+3 
+Distribution of methyl 
+orange solution (1), 
+Eriochrome® Black T mixture 
+(1), and murexide mixture (1) 
+to students 
+Beaker, 50 mL 
+1 
+To check the pH value of W 
+and to fill burette 
+pH indicator strips 
+10 
+To check the pH value of W,  
+of neutralized sample in part 
+II, and of alkalified sample in 
+part III 
+Burette, 25 mL 
+1 
+For titrations 
+
+===== [P112/114] =====
+Laboratory stand with burette 
+holder 
+1 
+For titrations 
+Funnel, fitting the burette 
+1 
+To fill the burette 
+Erlenmeyer flask, 250 mL 
+3 
+For titrations 
+Volumetric pipette, 25.00 mL 
+1 
+To aliquot samples 
+Pipette bulb 
+1 
+To aliquot samples 
+Plastic pipette 
+3 
+For addition of methyl 
+orange (1), 1.0 M HCl (1), and 
+1.0 M NaOH (1) 
+Hot plate 
+1 
+For sample preparation in 
+part II 
+Water bath 
+1 
+For sample preparation in 
+part II 
+Thermometer 
+1 
+To monitor water bath 
+temperature 
+Spatula 
+1 
+For addition of Eriochrome® 
+Black T and Murexide 
+H2O wash bottle 
+1 
+To clean glassware 
+ 
+Preparations: 
+Preparations are outlined to suffice for ~20 students. 
+Students’ samples W: 
+1. Prepare individual stocks for CaCl2.2H2O, MgCl2.6H2O, and NaHCO3 in 500 mL volumetric flasks: 
+ 
+1800 mg CaCl2.2H2O to 500 mL H2O 
+ 
+550 mg MgCl2.6H2O to 500 mL H2O 
+ 
+1150 mg NaHCO3 to 500 mL H2O 
+2. Aliquot 25 mL of each stock solution to a student’s 500 mL volumetric flask and dilute to the mark 
+with H2O. The corresponding solution contains [Ca2+] = 1.22 mM, [Mg2+] = 0.27 mM, and 
+[HCO3–] = 1.37 mM. 
+ 
+ 
+
+===== [P113/114] =====
+Methyl orange: 
+1. In a 100 mL volumetric flask, dissolve 1.00 g methyl orange in EtOH. 
+2. Distribute the solution to students’ vials. 
+EDTA standard solution: 
+1. In a 1000 mL volumetric flask, dissolve 3.72 g in H2O. 
+2. Distribute to the standard solution to students’ bottles. 
+pH buffer (pH = 10, cHB+ + cB = 8.8 M): 
+1. In a 1000 mL volumetric flask, add 
+ 
+70 g NH4Cl 
+ 
+570 mL concentrated NH3 (25% in H2O) 
+2. Fill to the mark with H2O. 
+3. Distribute to the buffer to students’ bottles. 
+Eriochrome® Black T: 
+1. Grind 25 mg Eriochrome® Black T and 10 g NaCl to a fine powder. 
+2. Distribute to students’ vials. 
+Murexide: 
+1. Grind 100 mg murexide and 10 g NaCl to a fine powder. 
+2. Distribute to students’ vials. 
+0.010 M HCl solution, 1.0 M HCl solution, 1.0 M NaOH solutions are commercially available or can be 
+prepared from simple dilution or dissolution. 
+Solutions (calculations based on preparations outlined above): 
+1. The pH value of W is about 8 depending on the used amount of NaHCO3. Being 2 pH units below 
+pKa,2, it can be calculated that [HCO3–]/[CO32–] > 100 and, therefore, the presence of CO32– can be 
+neglected: 
+HCO3– + HCl → H2CO3 + Cl– 
+or 
+HCO3– + HCl → CO2 (aq) + H2O + Cl– 
+
+===== [P114/114] =====
+2. Carbonate hardness (CH) includes all Ca2+ and Mg2+ balanced by HCO3– and CO32– in solution. As 
+established in task 1, the presence of CO32– can be neglected: 
+([Ca2+] + [Mg2+])CH = 1
+2 ∗[HCO3
+–] + [CO3
+2−] ≅1
+2 ∗[HCO3
+–] 
+[HCO3
+–] =
+𝑉1
+𝑉𝑠𝑎𝑚𝑝𝑙𝑒,1
+∗[HCl]𝑠𝑡𝑎𝑛𝑑𝑎𝑟𝑑= 6.85 mL
+50.00 mL ∗10.0 mM = 1.37 mM 
+([Ca2+] + [Mg2+])CH = 1
+2 ∗1.37 mM = 0.69 mM 
+3. Total hardness (TH) can be calculated directly from the co-titration of both alkaline earth metals: 
+([Ca2+] + [Mg2+])TH =
+𝑉2
+𝑉𝑠𝑎𝑚𝑝𝑙𝑒,2
+∗[EDTA]𝑠𝑡𝑎𝑛𝑑𝑎𝑟𝑑= 7.47 mL
+50.00 mL ∗10.0 mM = 1.49 mM 
+4. The ratio can be calculated from the titration of Ca2+ and the previous result: 
+[Ca2+] =
+𝑉3
+𝑉𝑠𝑎𝑚𝑝𝑙𝑒,3
+∗[EDTA]𝑠𝑡𝑎𝑛𝑑𝑎𝑟𝑑= 6.12 mL
+50.00 mL ∗10.0 mM = 1.22 mM 
+[Ca2+]
+[Mg2+] =
+[Ca2+]
+([Ca2+] + [Mg2+])TH −[Ca2+] =
+1.22 mM
+1.49 mM −1.22 mM = 4.51 
+5. The correct answers are: 
+o Addition 
+of 
+Ca(OH)2: 
+Lime 
+softening, 
+i.e. 
+Ca2+ 
+removal 
+by 
+Ca2+ + 2 HCO3– + Ca(OH)2 → 2 CaCO3 ↓ + 2 H2O 
+o Pass through ion exchange resin (NaCl-regenerated): Ca2+ and Mg2+ removal by 
+2 (R-SO3)Na + M2+ → 2 (R-SO3)2M + 2 Na+ using R-SO32– to abbreviated the resin 
+o Boiling: 
+Removal 
+of 
+carbonate 
+hardness 
+by 
+HCO3– 
+auto-protonation 
+by 
+M2+ + 2 HCO3–→ MCaCO3 ↓ + CO2 ↑ + H2O 

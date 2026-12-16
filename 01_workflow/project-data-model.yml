@@ -1,0 +1,125 @@
+# 项目数据模型草案 v0.1
+# 用途：项目身份、目录叶节点、引用/图件/状态清单；正文不存入此 YAML。
+# 校验/渲染工具尚未建立；字段需在真实小样后冻结。
+
+project:
+  project_id: "CHIO-YYYY-MM-DD-topic"
+  title: ""
+  mode: "lecture" # 本轮详设 lecture；兼容 paper/topic/existing-manuscript
+  audience: ""
+  purpose: ""
+  current_snapshot: "v001"
+  authoring_format: "qmd"
+  render_targets: ["html-preview", "docx-teacher", "docx-student"]
+  default_chemistry_rules:
+    balanced_equations: true
+    simplest_integer_coefficients: true
+    phase_symbols: "only-when-phase-is-assessed"
+    structural_completeness:
+      stereochemistry: true
+      formal_and_total_charge: true
+      coordination_bonds_and_donor_atoms: true
+      electron_pushing_arrows: true
+      explicit_hydrogens: "when-needed"
+      lone_pairs: "when-needed"
+      abbreviations_allowed: true
+    sig_fig_policy: "project-level-default; override-per-node-only"
+
+sources:
+  # 原始文件保留外部路径；抽取文本/图像副本放项目 sources/extracted 或 assets。
+  - source_id: "SRC01"
+    title: ""
+    citation: ""
+    doi: ""
+    original_path: ""
+    pdf_pages: null
+    printed_pages: ""
+    version_date: ""
+    extraction_status: "pending" # pending/text-extracted/ocr-needed/verified
+    checksum_sha256: ""
+    read_only: true
+    notes: ""
+
+source_points:
+  - point_id: "P001"
+    source_id: "SRC01"
+    point_title: ""
+    pdf_page_range: [1, 2]
+    printed_page_range: ""
+    object_type: "reaction" # reaction/experiment/dataset/mechanism/structure/concept
+    objects: ["Scheme 1", "Figure 2b", "Table 1"]
+    summary: ""
+    claims_supported: ["CL001"]
+    evidence_type: "DIRECT" # DIRECT/DERIVED/INTERPRETATION/TASK_GIVEN/UNVERIFIED
+    verification_status: "pending"
+    extraction_asset_ids: ["AS001"]
+    selection_status: "proposed" # proposed/selected/rejected
+
+claims:
+  - claim_id: "CL001"
+    proposition: ""
+    evidence_type: "DIRECT"
+    source_point_ids: ["P001"]
+    use_in_nodes: ["U001"]
+    confidence: "verified" # verified/derived/interpretation/unverified
+    caveat: ""
+
+nodes:
+  - node_id: "U001"
+    parent_id: null
+    order: 1
+    title: ""
+    node_type: "knowledge" # knowledge/question/mixed/figure-only
+    source_point_ids: ["P001"]
+    claim_ids: ["CL001"]
+    content_file: "content/nodes/U001.qmd" # 正文QMD不重复写node_id/title/status front matter
+    answer_file: ""
+    rubric_file: ""
+    status: "proposed" # proposed/selected/detailed/wording-selected/drafted/locked/rendered/rejected
+    lock_scope: "node-only"
+    depends_on: []
+    user_decisions: []
+    notes: ""
+    figure_intro: "" # 正文图前的一句结论概述
+    figure_caption: "" # 实验条件等图题信息
+
+assets:
+  - asset_id: "AS001"
+    asset_type: "source-figure-crop" # source-figure-crop/chemdraw/svg/png/table/equation
+    source_id: "SRC01"
+    source_point_id: "P001"
+    node_id: "U001"
+    original_locator: "PDF p.1, Figure 2b"
+    editable_master: "assets/images/AS001-source.png"
+    preview_file: "assets/images/AS001-preview.png"
+    rendered_caption: ""
+    experimental_conditions: ""
+    caption_teacher_source_note: ""
+    status: "placeholder" # placeholder/user-draft/verified/locked/inserted
+    sha256: ""
+
+wording_choices:
+  - wording_id: "W001"
+    target_id: "U001"
+    candidate_number: 1
+    wording_text: ""
+    selected: false
+    status: "proposed" # proposed/selected/rejected/locked
+    user_feedback: ""
+
+change_log:
+  - change_id: "CHG001"
+    timestamp: ""
+    user_instruction_verbatim: ""
+    authorized_target_ids: ["U001"]
+    operation: "rewrite"
+    changed_files: []
+    unchanged_scope_assertion: "Only the named target IDs were modified."
+    validation: "pending"
+
+# 重要：
+# 1) 不把 QMD 正文同步复制到本文件，避免双源冲突。
+# 2) ID 稳定；标题重命名不改变 ID。
+# 3) LOCKED 节点不被组装程序或 AI 覆写。
+# 4) 学生版 DOCX 可隐藏来源注释与答案文件；教师版保留。
+# 5) Quarto/渲染工具、模板版本待用户批准与小样验证后再写入构建配置。

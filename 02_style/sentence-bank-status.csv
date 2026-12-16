@@ -1,0 +1,41 @@
+id,domain,category,examples_collected,user_confirmed,rule_status,source_locator,notes
+L01,lecture,title,1,true,conclusion_for_subsection_only,,chapter titles use topic noun; second-level heading may state conclusion
+L02,lecture,section-opening,1,true,only_if_informative,,valuable regularity summary only; no filler intro
+L03,lecture,definition,1,true,confirmed,,use “X是指…” then example
+L04,lecture,observation,1,true,confirmed,,observation and explanation may share sentence if subject/evidence clear
+L05,lecture,procedure,1,true,confirmed,,keep result-relevant steps; default omit workup/purification
+L06,lecture,reaction-conditions,1,true,confirmed,,retain material conditions and original numeric values; sequence-first if order matters
+L07,lecture,data-report,1,true,confirmed,,keep data affecting explanation/uniqueness/score; 3+ groups as table
+L08,lecture,result-conclusion,1,true,confirmed,,use measured/observed for observations; not yet calibrated evidence-strength verbs
+L09,lecture,interpretation,1,true,confirmed,,do not foreground authors except where attribution matters
+L10,lecture,mechanism,1,true,confirmed,,intermediate sequence; detail based on source evidence and difficulty
+L11,lecture,selectivity,1,true,confirmed,,compare conformers/TS then structural factor then pathway advantage
+L12,lecture,comparison,1,true,partially_confirmed,,need calibrate prose comparison sentence
+L13,lecture,term-introduction,1,true,confirmed,,“X是指…” then explanatory example
+L14,lecture,figure-table-intro,1,true,confirmed,,preceding text summarizes conclusion; caption holds conditions
+L15,lecture,transition,1,true,confirmed,,only when logical shift needed; no filler phrases
+L16,lecture,scope-boundary,1,false,pending,,e.g. model assumptions and applicability statements
+L17,lecture,summary,0,true,partially_confirmed,,subsection opener only if informative regularity; no generic wrap-up
+Q01,exam,global-intro,1,true,confirmed,,give system/background/motivation and lead to targets; ban “本题讨论/探讨”
+Q02,exam,write-equation,1,true,confirmed,,use 写出; balanced simplest integer coefficients as global default; phase symbols only when relevant
+Q03,exam,draw-structure,1,true,confirmed,,default complete stereochemistry/charge/coordination/electron arrows as applicable
+Q04,exam,complete-equation,1,true,merged_into_Q02,,use 写出 consistently
+Q05,exam,calculate,1,true,confirmed,,use 计算 for numeric result; units/precision default via project rules
+Q06,exam,explain,1,true,confirmed,,“解释X现象/趋势的原因” or “解释Y在该步骤中的作用”
+Q07,exam,compare-rank,1,true,confirmed,,explicit objects/property/conditions/order direction
+Q08,exam,predict-transfer,1,true,confirmed,,state one changed variable and other conditions unchanged
+Q09,exam,judge-evidence,1,true,confirmed,,use 根据数据判断…成立/是哪一种; reasons only if requested
+Q10,exam,experiment-correct,1,true,partially_confirmed,,distinguish 指出 vs 指出并改正; correct normally no consequence request
+Q11,exam,open-design,1,true,confirmed,,do not use without scoring rubric
+Q12,exam,verify-data,1,true,partially_confirmed,,need wording standard not using “支持”
+Q13,exam,estimate-range,1,true,partially_confirmed,,rarely use 估算; need range/precision style
+Q14,exam,transition-task,1,true,partially_confirmed,,avoid empty transitional question lead-ins
+Q15,exam,hint-fallback,1,true,confirmed,,tool/definition/formula only, no key answer; local scope understood
+Q16,exam,boundary-instruction,1,true,partially_confirmed,,project/global rules once; local exception only
+Q17,exam,describe-list,1,true,confirmed,,use 写出 broadly; case analysis requires finite scope; multitopic wording still needs examples
+Q18,exam,proof-derive,1,true,confirmed,,推导=from premises to relation/formula; 证明=derive known result and justify conditions
+Q19,exam,multi-select,1,true,confirmed,,rare principle-level use; clearly state multiple answers and scoring/penalty
+Q20,exam,intermediate-scope,1,true,confirmed,,state expected count; extra correct structures not penalized; score by key route coverage
+Q21,exam,subquestion-error-propagation,1,true,confirmed,,if later derivation remains valid after earlier wrong value, do not propagate deduction; no fallback value
+Q22,exam,prompt-candidate-output,1,true,confirmed,,selected detail gets multiple candidates, numbered only without tags/explanations
+Q23,exam,preview-output,1,true,confirmed,,preview aligns each question with answer/rubric; export separates question and answer files
